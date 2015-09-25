@@ -2,6 +2,8 @@
 
 Requirements Analysis, Prototyping, Project Plan
 
+due Oct 9
+
 ---
 
 Specify requirements using use cases.
