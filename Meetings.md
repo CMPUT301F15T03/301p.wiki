@@ -1,4 +1,4 @@
-# attendance
+# Attendance
 * Joshua
 * John
 * Michelle
@@ -6,28 +6,33 @@
 * Ross
 * Quentin
 
-# summary 
+# Catch up 
 
-* Udey conributed to project part 1
+Udey
+* Until now: conributed to project part 1
 * Before next meeting: dividing requirements
 
-* Kyle - nothing
-* Next: working on requirements for pt 4, pt 5
+Kyle
+* Until now: nothing
+* Before next meeting: working on requirements for pt 4, pt 5
 
+Michelle
+* Until now: android design docs
+* Before next meeting: components we need
 
-* Michelle - android design docs
-* Next: components we need
+Quentin
+* Until now: UC scenarios on wiki
+* Before next meeting: templates
 
-* Quentin - UC scenarios on wiki
-* Next: templates
+Ross
+* Until now: user stories
+* Before next meeting: template, on wiki.
 
-* Ross - user stories
-* Next template, on wiki.
+John
+* Until now: design
+* Before next meeting: wireframes
 
-* John  - design
-* next: wireframes
-
-===============================
+# Minutes - Specific advice
 
 * Joshua marks projects
 * Not a pop quiz - feel free to email him ("Am I doing this right?", "Will I get an A")
@@ -35,12 +40,12 @@
 
 
 * Division of labor is critical
-** major component is teamwork
-** Joshua looks at commits - ensure balance of workload
-** Tempting to divide things up based on item (UML, ...)
-** Instead, divide based on user stories
-** each individual takes on several user stories
-*** represented in uml, storyboard, tests, ...
+  * major component is teamwork
+  * Joshua looks at commits - ensure balance of workload
+  * Tempting to divide things up based on item (UML, ...)
+  * Instead, divide based on user stories
+  * each individual takes on several user stories
+    * represented in uml, storyboard, tests, ...
 
 * Project pt 2 - no code
   * storyboard
@@ -52,12 +57,12 @@
 
 
 * UI mockups and storyboards
-** storyboard: one usecase at a time
-** mockup: has every screen
-** You should reuse mockups for storyboards
-** use any tool you like - paper is cool
-** Joshua says, use android studio tool and take screen shot!
-** put all this stuff in git (not facebook, duh)
+  * storyboard: one usecase at a time
+  * mockup: has every screen
+  * You should reuse mockups for storyboards
+  * use any tool you like - paper is cool
+  * Joshua says, use android studio tool and take screen shot!
+  * put all this stuff in git (not facebook, duh)
 
 
 Marking:
@@ -65,8 +70,10 @@ Marking:
 * you can keep working, but late stuff will not be marked
 * follow the rubric!!!
 * Also use rubrik for prioritization of tasks.
-** if you spend all your time coding you will have a bad time
-** Non code stuff == potentially more marks in less time.
+  * if you spend all your time coding you will have a bad time
+  * Non code stuff == potentially more marks in less time.
+
+#Minutes - General
 
 
 Joshua is the manager
@@ -82,14 +89,14 @@ Work
 
 Kyle question:
 * Pull requests?
-** NOPE!
+  * NOPE!
 
 
 Glossary
 * justify definitions of all major words that are used in use cases
-** uc has gps? Define it and give a citation.
-** uc has shopping cart? Find someone's good definition of shopping cart and copy/paste/cite it
-* What is a uc? preconditions, trigger, basic flow, postconditions, exceptions. Basically ece321
+  * uc has gps? Define it and give a citation.
+  * uc has shopping cart? Find someone's good definition of shopping cart and copy/paste/cite it
+    * What is a uc? preconditions, trigger, basic flow, postconditions, exceptions. Basically ece321
 
 
 Tests
