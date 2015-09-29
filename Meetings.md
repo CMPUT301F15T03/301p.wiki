@@ -1,33 +1,31 @@
 # attendance
-*Joshua
-*John
-*Michelle
-*Udey
-*Ross
-*Quentin
+* Joshua
+* John
+* Michelle
+* Udey
+* Ross
+* Quentin
 
 # summary 
 
-*Udey conributed to project part 1
-*Before next meeting: dividing requirements
+* Udey conributed to project part 1
+* Before next meeting: dividing requirements
 
-*Kyle - nothing
-*Next: working on requirements for pt 4, pt 5
+* Kyle - nothing
+* Next: working on requirements for pt 4, pt 5
 
 
-*Michelle - android design docs
-*Next: components we need
+* Michelle - android design docs
+* Next: components we need
 
-*Quentin - UC scenarios on wiki
-*Next: templates
+* Quentin - UC scenarios on wiki
+* Next: templates
 
-*Ross - user stories
-*Next template, on wiki.
+* Ross - user stories
+* Next template, on wiki.
 
-*John  - design
+* John  - design
 * next: wireframes
-
-
 
 ===============================
 
@@ -44,13 +42,13 @@
 ** each individual takes on several user stories
 *** represented in uml, storyboard, tests, ...
 
-*Project pt 2 - no code
-** storyboard
-** uml
-** release plan
-** use cases (DO ME FIRST)
-** make sure storyboard reflects use cases
-** in general, make sure everything is synchronized (uml, tests, ...)
+* Project pt 2 - no code
+  * storyboard
+  * uml
+  * release plan
+  * use cases (DO ME FIRST)
+  * make sure storyboard reflects use cases
+  * in general, make sure everything is synchronized (uml, tests, ...)
 
 
 * UI mockups and storyboards
