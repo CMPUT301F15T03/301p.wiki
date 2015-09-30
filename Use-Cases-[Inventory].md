@@ -5,7 +5,7 @@
 | Trigger               | Owner presses add button in the inventory browse UI |
 | Precondition          | User has been created and does not have particular item |
 | Postcondition         | User now has the item they have added in their inventory |
-| Main Success Scenario |<ol><li> ElasticSearch server has a record of the item in inventory </li><li> Friends of owner can also see the item if it is not private </li></ol>|
+| Main Success Scenario |<ol><li>ElasticSearch server has a record of the item in inventory</li><li>Friends of owner can also see the item if it is not private</li></ol>|
 | Exceptions            |TEXT|
 | Includes              |TEXT|
 | Extends               |TEXT|
