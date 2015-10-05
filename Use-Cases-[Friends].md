@@ -1,10 +1,10 @@
 #####US02.05.01 - As an owner or borrower, I will be able to view the profile of anyone I know of including friends.
-| Title                 | UCX|
+| Title                 | View Profile |
 |:----------------------|:---|
-| Primary Actor         |Claimant|
-| Goal                  |Optionally attach photographs of items to an item.|
+| Primary Actor         |Owner|
+| Goal                  |View a friend's profile|
 | Trigger               |TEXT|
-| Precondition          |TEXT|
+| Precondition          |Friend exists|
 | Postcondition         |TEXT|
 | Main Success Scenario |TEXT|
 | Exceptions            |TEXT|
