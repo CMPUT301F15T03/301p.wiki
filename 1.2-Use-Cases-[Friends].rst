@@ -1,0 +1,345 @@
+TODO numbering
+==============
+
+US02.01.01 - As an owner, I want to track people I know. Adding a textual username should be enough.
+----------------------------------------------------------------------------------------------------
+
+US02.02.01 - As an User, I want to add friends
+----------------------------------------------
+
+\| Title \| UC2.02.01. Add a Friend\| \|:----------------------\|:---\|
+\| Actors \|User, Friend\| \| Goal \|Add a Friend via Username\| \|
+Trigger \|\| \| Precondition \|
+
+.. raw:: html
+
+   <ul>
+
+.. raw:: html
+
+   <li>
+
+Friend exists
+
+.. raw:: html
+
+   </li>
+
+.. raw:: html
+
+   <li>
+
+Friend is not in User's Friend List
+
+.. raw:: html
+
+   </li>
+
+.. raw:: html
+
+   </ul>
+
+\| \| Postcondition \|Friend is added to User's Friend List\| \| Main
+Success Scenario \|Friend is successfully added to User's Friend List.\|
+\| Normal Flow \|
+
+.. raw:: html
+
+   <ol>
+
+.. raw:: html
+
+   <li>
+
+Open the Search View
+
+.. raw:: html
+
+   </li>
+
+.. raw:: html
+
+   <li>
+
+Search for the Friend based on their Username
+
+.. raw:: html
+
+   </li>
+
+.. raw:: html
+
+   <li>
+
+Select the Add Button
+
+.. raw:: html
+
+   </li>
+
+.. raw:: html
+
+   <ol>
+
+\| \| Alternate Flow \|\| \| Exceptions \|\| \| Includes \|\| \| Extends
+\|TEXT\| \| Tested By \|link\|
+
+US02.03.01 - As an owner, I want to remove friends
+--------------------------------------------------
+
+\| Title \| UC2.03.01 Add a Friend\| \|:----------------------\|:---\|
+\| Actors \|User, Friend\| \| Goal \|Reove a friend\| \| Trigger \|\| \|
+Precondition \|
+
+.. raw:: html
+
+   <ul>
+
+.. raw:: html
+
+   <li>
+
+Friend exists
+
+.. raw:: html
+
+   </li>
+
+.. raw:: html
+
+   <li>
+
+Friend is in the User's Friend List
+
+.. raw:: html
+
+   </li>
+
+.. raw:: html
+
+   </ul>
+
+\| \| Postcondition \|Friend is removed from User's Friend List\| \|
+Main Success Scenario \|Friend is successfully remofed from User's
+Friend List.\| \| Normal Flow \|
+
+.. raw:: html
+
+   <ol>
+
+.. raw:: html
+
+   <li>
+
+Open the Search View
+
+.. raw:: html
+
+   </li>
+
+.. raw:: html
+
+   <li>
+
+Search for the Friend based on their Username
+
+.. raw:: html
+
+   </li>
+
+.. raw:: html
+
+   <li>
+
+Select the Add Button
+
+.. raw:: html
+
+   </li>
+
+.. raw:: html
+
+   <ol>
+
+\| \| Alternate Flow \|\| \| Exceptions \|\| \| Includes \|\| \| Extends
+\|TEXT\| \| Tested By \|link\|
+
++-------------------------+--------------------------------------+
+| Title                   | UC2.03.01 Remove a Friend            |
++=========================+======================================+
+| Actors                  | User, Friend                         |
++-------------------------+--------------------------------------+
+| Goal                    | Remove Friend from User's Friend List|
++-------------------------+--------------------------------------+
+| Trigger                 |                                      |
++-------------------------+--------------------------------------+
+| Precondition            | - Friend exists                      |
+|                         | - Friend is a member of User's Friends list|
++-------------------------+--------------------------------------+
+| Postcondition           | Friend is removed from Users Friend List |
++-------------------------+------------------------------------------------+
+| Normal Flow             | 1. User opens app for the first time           |
+|                         | 2. User is prompted to enter their information |
+|                         | 3. User enters the required information        |
+|                         | 4. User presses the confirm button             |
+|                         | 5. User's Profile is created.                  |
++-------------------------+------------------------------------------------+
+| Alternate Flow          |                                      |
++-------------------------+-------------------------------------------------------+
+| Exceptions              | 3.1 User does not enter all required information      |
+|                         | 3.2 User is prompted to enter the missing information |
++-------------------------+-------------------------------------------------------+
+| Includes                |                                      |
++-------------------------+--------------------------------------+
+| Extends                 | TEXT                                 |
++-------------------------+--------------------------------------+
+| Tested By               | link                                 |
++-------------------------+--------------------------------------+
+
+
+US02.04.01 - As an owner or borrower, I will have a profile where by my contact information and city are recorded.
+------------------------------------------------------------------------------------------------------------------
+
++-------------------------+--------------------------------------+
+| Title                   | UC2.04.01 Create a new profile       |
++=========================+======================================+
+| Actors                  | User                                 |
++-------------------------+--------------------------------------+
+| Goal                    | Create a profile                     |
++-------------------------+--------------------------------------+
+| Trigger                 |                                      |
++-------------------------+--------------------------------------+
+| Precondition            | - user opens the app                 |
+|                         | - user does not have a profile       |
++-------------------------+--------------------------------------+
+| Postcondition           | user has a profile                   |
++-------------------------+------------------------------------------------+
+| Normal Flow             | 1. User opens app for the first time           |
+|                         | 2. User is prompted to enter their information |
+|                         | 3. User enters the required information        |
+|                         | 4. User presses the confirm button             |
+|                         | 5. User's Profile is created.                  |
++-------------------------+------------------------------------------------+
+| Alternate Flow          |                                      |
++-------------------------+-------------------------------------------------------+
+| Exceptions              | 3.1 User does not enter all required information      |
+|                         | 3.2 User is prompted to enter the missing information |
++-------------------------+-------------------------------------------------------+
+| Includes                |                                      |
++-------------------------+--------------------------------------+
+| Extends                 | TEXT                                 |
++-------------------------+--------------------------------------+
+| Tested By               | link                                 |
++-------------------------+--------------------------------------+
+
+User isa Profile?
+
++-------------------------+--------------------------------------+
+| Title                   | UC2.04.02 Edit an existing profile   |
++=========================+======================================+
+| Actors                  | User, Profile                        |
++-------------------------+--------------------------------------+
+| Goal                    | Edit the User's existing Profile     |
++-------------------------+--------------------------------------------------------+
+| Trigger                 | User wants to change some information on their profile |
++-------------------------+--------------------------------------------------------+
+| Precondition            | User has an existing profile         |
++-------------------------+--------------------------------------+
+| Postcondition           | User's Profile is updated            |
++-------------------------+------------------------------------------------------------+
+| Normal Flow             | 1. User navigates to their Profile.                        |
+|                         | 2. User selects "Edit"                                     |
+|                         | 3. User is presented with his/her profile in editable form |
+|                         | 4. User updates their information                          |
+|                         | 5. User selects 'save'                                     |
++-------------------------+------------------------------------------------------------+
+| Alternate Flow          |                                      |
++-------------------------+--------------------------------------+
+| Exceptions              | 4.1 Not all required fields are filled                |
+|                         | 4.2 User is prompted to enter the missing information |
++-------------------------+--------------------------------------+
+| Includes                |                                      |
++-------------------------+--------------------------------------+
+| Extends                 | TEXT                                 |
++-------------------------+--------------------------------------+
+| Tested By               | link                                 |
++-------------------------+--------------------------------------+
+
+US02.05.01 - As an owner or borrower, I will be able to view the profile of anyone I know of including friends.
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
++-------------------------+---------------------------------------+
+| Title                   | UC2.05.01.01 View Profile of a User   |
++=========================+=======================================+
+| Actors                  | User                                  |
++-------------------------+---------------------------------------+
+| Goal                    | View another User's profile           |
++-------------------------+---------------------------------------+
+| Trigger                 | Search for a User                     |
++-------------------------+---------------------------------------+
+| Precondition            | User exists on server                 |
++-------------------------+---------------------------------------+
+| Postcondition           | User sees User's profile              |
++-------------------------+---------------------------------------+
+| Main Success Scenario   | User sees User's profile              |
++-------------------------+---------------------------------------+
+| Normal Flow             |                                       |
++-------------------------+---------------------------------------+
+| Alternate Flow          |                                       |
++-------------------------+---------------------------------------+
+| Exceptions              | User does not exist                   |
++-------------------------+---------------------------------------+
+| Includes                |                                       |
++-------------------------+---------------------------------------+
+| Extends                 |                                       |
++-------------------------+---------------------------------------+
+| Tested By               | link                                  |
++-------------------------+---------------------------------------+
+
+\| Title \| UC2.05.01.02 View Profile of a Friend\|
+\|:----------------------\|:---\| \| Actors \|User\| \| Goal \|View
+Friend's profile\| \| Trigger \|Navigate to a Friend via the Friends
+List\| \| Precondition \|User exists on server\| \| Postcondition \|User
+sees User's profile\| \| Main Success Scenario \|User sees User's
+profile\| \| Normal Flow \|
+
+.. raw:: html
+
+   <ol>
+
+.. raw:: html
+
+   <li>
+
+Open the Friends List
+
+.. raw:: html
+
+   </li>
+
+.. raw:: html
+
+   <li>
+
+Select the Friend to view
+
+.. raw:: html
+
+   </li>
+
+.. raw:: html
+
+   <li>
+
+The Friend's Profile is displayed
+
+.. raw:: html
+
+   </li>
+
+.. raw:: html
+
+   </ol>
+
+\| \| Alternate Flow \|\| \| Exceptions \|User does not exist\| \|
+Includes \|UC2.05.01.01\| \| Extends \|TEXT\| \| Tested By \|TEXT\|
