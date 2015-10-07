@@ -10,4 +10,5 @@
 | Borrower              |A User that has borrowed an item from another User|
 | Owner                 |A User that has leant an item to another User|
 | Username              |A textual String that uniquely identifies a User|
+| Offline               |No network connectivity|
 ---
