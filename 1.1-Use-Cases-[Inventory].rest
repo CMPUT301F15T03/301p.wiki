@@ -3,13 +3,8 @@
 +=========================+=====================================================================================+
 | Actors                  | Owner                                                                               |
 +-------------------------+-------------------------------------------------------------------------------------+
-| Goal                    | Add an item to the owner's inventory with:                                          |
-|                         | - Name                                                                              |
-|                         | - Quantity                                                                          |
-|                         | - Quality                                                                           |
-|                         | - Category                                                                          |
-|                         | - Private/public status                                                             |
-|                         | - Comments                                                                          |
+| Goal                    | Add an item to the owner's inventory with: Name, Quantity, Quality, Category,        |
+|                         | Private/public status, Comments                                                     |
 +-------------------------+-------------------------------------------------------------------------------------+
 | Trigger                 | Owner presses add button in the inventory browse UI                                 |
 +-------------------------+-------------------------------------------------------------------------------------+
@@ -32,8 +27,9 @@
 +-------------------------+-------------------------------------------------------------------------------------+
 | Related User Storys     | US01.01.01                                                                          |
 |                         | As an owner, I want to remove, edit, or add an item to my inventory that I want to  |
-|                         | share. It will have a name, quantity, quality, category, if I want to share it with |  
-|                         | others, and comments.                                                               |
+|                         | share. It will have a name, quantity, quality, category, if I want to share it with |
+|                         | others, and comments.                                                               |	
+|                         |                                                                                     |
 +-------------------------+-------------------------------------------------------------------------------------+
 
 +-------------------------+-------------------------------------------------------------------------------------+
@@ -41,13 +37,8 @@
 +=========================+=====================================================================================+
 | Actors                  | Owner                                                                               |
 +-------------------------+-------------------------------------------------------------------------------------+
-| Goal                    | Edit an item to the owner's inventory and change some of the following:             |
-|                         | - Name                                                                              |
-|                         | - Quantity                                                                          |
-|                         | - Quality                                                                           |
-|                         | - Category                                                                          |
-|                         | - Private/public status                                                             |
-|                         | - Comments                                                                          |
+| Goal                    | Edit an item to the owner's inventory and change some of the following: Name,       |
+|                         | Quantity, Quality, Category, Private/public status, Comments                        |
 +-------------------------+-------------------------------------------------------------------------------------+
 | Trigger                 | Owner presses edit button item info view                                            |
 +-------------------------+-------------------------------------------------------------------------------------+
@@ -77,6 +68,7 @@
 |                         |                                                                                     |
 |                         | US01.05.01                                                                          |
 |                         | As an owner, I want to edit and modify inventory items.                             |
+|                         |                                                                                     |
 +-------------------------+-------------------------------------------------------------------------------------+
 
 +-------------------------+-------------------------------------------------------------------------------------+
@@ -113,4 +105,5 @@
 |                         |                                                                                     |
 |                         | US01.06.01                                                                          |
 |                         | As an owner, I want to delete inventory items.                                      |
+|                         |                                                                                     |
 +-------------------------+-------------------------------------------------------------------------------------+
