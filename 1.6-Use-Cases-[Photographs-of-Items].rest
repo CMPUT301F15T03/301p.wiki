@@ -47,48 +47,47 @@
 
 
 +-------------------------+-------------------------------------------------------------------------------------+
-| Title                   | UC06.05.01 DownloadSelectivePhotosWhenAutoDownloadDisabled                  |                                     |
+| Title                   | UC06.05.01 DownloadSelectivePhotosWhenAutoDownloadDisabled                          |
 +=========================+=====================================================================================+
-| Actors                  | Borrower                                                                    |
+| Actors                  | Borrower                                                                            |
 +-------------------------+-------------------------------------------------------------------------------------+
-| Goal                    | Download selective inventory photos manually when automatic photo downloads |
-|                         | are disabled.                                                               |
+| Goal                    | Download selective inventory photos manually when automatic photo downloads         |
+|                         | are disabled.                                                                       |
 +-------------------------+-------------------------------------------------------------------------------------+
-| Trigger                 | Borrower wants to download an attached photograph on an item when automatic | |                         | downloads are disabled.                                                     |
+| Trigger                 | Borrower wants to download an attached photograph on an item when automatic         |
+|                         | downloads are disabled.                                                             |
 +-------------------------+-------------------------------------------------------------------------------------+
-| Precondition            | - Photograph exists, is attached to the item.
-|
-|                         | - Automatic downloads are disabled.
-|                         
-|                         | - This image has not bee previously cached (see Postcondition).    
-|
+| Precondition            | - Photograph exists, is attached to the item.                                       |
+|                         |                                                                                     |
+|                         | - Automatic downloads are disabled.                                                 |
+|                         |                                                                                     |
+|                         | - This image has not bee previously cached (see Postcondition).                     |
+|                         |                                                                                     |
 +-------------------------+-------------------------------------------------------------------------------------+
-| Postcondition           | Photograph is downloaded, is visible, and is cached for future visits.                                       |
+| Postcondition           | Photograph is downloaded, is visible, and is cached for future visits.              |
 +-------------------------+-------------------------------------------------------------------------------------+
-| Normal Flow             | 1. Borrower is viewing the item and its details.                                                     |
-|                         | 2. The image section shows a UI element in place of the image that is not 
-|                         |    cached.
-|
-|                         | 3. User taps on the UI element.                                               |
-|                         | 4. A full screen pop-up is displayed showing the download progress.                                  |
-|                         | 5. The image is displayed when download finishes.                                  |
-|                         | 5. The image will be cached for future visits.                                  |
+| Normal Flow             | 1. Borrower is viewing the item and its details.                                    |
+|                         | 2. The image section shows a UI element in place of the image that is not           |
+|                         |    cached.                                                                          |
+|                         | 3. User taps on the UI element.                                                     |
+|                         | 4. A full screen pop-up is displayed showing the download progress.                 |
+|                         | 5. The image is displayed when download finishes.                                   |
+|                         | 5. The image will be cached for future visits.                                      |
 +-------------------------+-------------------------------------------------------------------------------------+
-| Alternate Flow          |  N/A                                                                                   |
+| Alternate Flow          |  N/A                                                                                |
 +-------------------------+-------------------------------------------------------------------------------------+
-| Exceptions              |  User is offline. The error message will be displayed.                                                                                   |
+| Exceptions              |  User is offline. The error message will be displayed.                              |
 +-------------------------+-------------------------------------------------------------------------------------+
-| Includes                |  N/A                                                                                   |
+| Includes                |  N/A                                                                                |
 +-------------------------+-------------------------------------------------------------------------------------+
-| Extends                 |  N/A                                                                                   |
+| Extends                 |  N/A                                                                                |
 +-------------------------+-------------------------------------------------------------------------------------+
 | Tested By               | link                                                                                |
 +-------------------------+-------------------------------------------------------------------------------------+
 | Related User Story      | US10.01.01                                                                          |
-|                         | As a user, I should be able to specify if I download images or not. 
-|
+|                         | As a user, I should be able to specify if I download images or not.                 |
+|                         |                                                                                     |
 |                         | US09.03.01                                                                          |
-|                         | As a borrower, I should be able to browse the inventories of friends that I
-|                         | previously looked at. Cache the inventories of the friends. 
-|
+|                         | As a borrower, I should be able to browse the inventories of friends that I         |
+|                         | previously looked at. Cache the inventories of the friends.                         |
 +-------------------------+-------------------------------------------------------------------------------------+
