@@ -72,7 +72,7 @@
 |                         | 3. User taps on the UI element.                                                     |
 |                         | 4. A full screen pop-up is displayed showing the download progress.                 |
 |                         | 5. The image is displayed when download finishes.                                   |
-|                         | 5. The image will be cached for future visits.                                      |
+|                         | 6. The image will be cached for future visits.                                      |
 +-------------------------+-------------------------------------------------------------------------------------+
 | Alternate Flow          |  N/A                                                                                |
 +-------------------------+-------------------------------------------------------------------------------------+
