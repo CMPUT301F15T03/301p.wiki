@@ -34,7 +34,7 @@
 +---------------------+-----------------------------------------------------------------------------------------+
 | Tested By           |                                                                                         |
 +---------------------+-----------------------------------------------------------------------------------------+
-| Related User Storys | US01.01.01                                                                              |
+| Related User Story  | US01.01.01                                                                              |
 |                     | As an owner, I want to remove, edit, or add an item to my inventory that I want to      |
 |                     | share. It will have a name, quantity, quality, category, if I want to share it with     |
 |                     | others, and comments.                                                                   |
@@ -81,7 +81,7 @@
 +---------------------+-----------------------------------------------------------------------------------------+
 | Tested By           |                                                                                         |
 +---------------------+-----------------------------------------------------------------------------------------+
-| Related User Storys | US01.01.01                                                                              |
+| Related User Story  | US01.01.01                                                                              |
 |                     | As an owner, I want to remove, edit, or add an item to my inventory that I want to      |
 |                     | share. It will have a name, quantity, quality, category, if I want to share it with     |
 |                     | others, and comments.                                                                   |
@@ -135,7 +135,7 @@
 +---------------------+-----------------------------------------------------------------------------------------+
 | Tested By           |                                                                                         |
 +---------------------+-----------------------------------------------------------------------------------------+
-| Related User Storys | US01.01.01                                                                              |
+| Related User Story  | US01.01.01                                                                              |
 |                     | As an owner, I want to remove, edit, or add an item to my inventory that I want to      |
 |                     | share. It will have a name, quantity, quality, category, if I want to share it with     |
 |                     | others, and comments.                                                                   |
@@ -171,7 +171,7 @@
 +---------------------+-----------------------------------------------------------------------------------------+
 | Tested By           |                                                                                         |
 +---------------------+-----------------------------------------------------------------------------------------+
-| Related User Storys | US-1.02.01                                                                              |
+| Related User Story  | US-1.02.01                                                                              |
 |                     | As an owner, I want to view my inventory and its details.                               |
 +---------------------+-----------------------------------------------------------------------------------------+
 
@@ -202,7 +202,7 @@
 +---------------------+-----------------------------------------------------------------------------------------+
 | Tested By           |                                                                                         |
 +---------------------+-----------------------------------------------------------------------------------------+
-| Related User Storys | US-1.02.01                                                                              |
+| Related User Story  | US-1.02.01                                                                              |
 |                     | As an owner, I want to view my inventory and its details.                               |
 |                     |                                                                                         |
 |                     | US01.03.01                                                                              |
