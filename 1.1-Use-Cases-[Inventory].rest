@@ -17,7 +17,7 @@
 +---------------------+-----------------------------------------------------------------------------------------+
 | Normal Flow         | - Owner navigates to the inventory view screen and presses the add button               |
 |                     | - Owner fills in all info for the item; some of the fields use bounded values such as   |
-|                     | quality, quantity, category, private/public status                                      |
+|                     |   quality, quantity, category, private/public status                                    |
 |                     | - Owner clicks save button                                                              |
 |                     | - Application confirms all values are valid                                             |
 |                     | - ElasticSearch server is updated with new item and info                                |
@@ -117,7 +117,8 @@
 |                     | - Any pending trades are now canceled                                                   |
 +---------------------+-----------------------------------------------------------------------------------------+
 | Normal Flow         | - Owner navigates to the inventory view screen and selects the item they wish to        |
-|                     | remove                                                                                  |
+|                     |   remove                                                                                |
+|					  | 																						|
 |                     | - Owner selects the remove item menu option                                             |
 |                     | - Owner is presented with a dialog to confirm removal (removal affects trades etc.)     |
 |                     | - Owner confirms their itent and removes item                                           |
