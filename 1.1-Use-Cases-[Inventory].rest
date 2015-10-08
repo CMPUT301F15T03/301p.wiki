@@ -118,7 +118,6 @@
 +---------------------+-----------------------------------------------------------------------------------------+
 | Normal Flow         | - Owner navigates to the inventory view screen and selects the item they wish to        |
 |                     |   remove                                                                                |
-|					  | 																						|
 |                     | - Owner selects the remove item menu option                                             |
 |                     | - Owner is presented with a dialog to confirm removal (removal affects trades etc.)     |
 |                     | - Owner confirms their itent and removes item                                           |
