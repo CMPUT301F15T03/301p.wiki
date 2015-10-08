@@ -45,6 +45,7 @@
 | Tested By             |TEXT|
 | Related User Story    |US06.03.01 - As an owner, I want to delete any attached photograph receipt on an item, so that unclear images can be re-taken.|
 
+
 +-------------------------+-------------------------------------------------------------------------------------+
 | Title                   | UC06.05.01 DownloadSelectivePhotosWhenAutoDownloadDisabled                                                       |
 +=========================+=====================================================================================+
