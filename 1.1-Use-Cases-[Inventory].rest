@@ -6,48 +6,21 @@
 | Goal                    | Add an item to the owner's inventory with: Name, Quantity, Quality, Category,       |
 |                         | Private/public status, Comments                                                     |
 +-------------------------+-------------------------------------------------------------------------------------+
-| Trigger                 | Owner presses add button in the inventory browse UI                                 |
+| Trigger                 | Owner wants to add item to their inventory                                          |
 +-------------------------+-------------------------------------------------------------------------------------+
-| Precondition            | User has been created and does not have the particular item                         |
+| Precondition            | - Owner has been created and does not have the particular item                      |
+|                         | - ElasticSearch server does not have a record of the item                           |
 +-------------------------+-------------------------------------------------------------------------------------+
-| Postcondition           | User now has the item they have added in their inventory                            |
+| Postcondition           | - Owner now has the item they have added in their inventory with all fields         |
+|                         | - ElasticSearch server now has record of the item in inventory                      |
+|                         | - Friends can now see the item when they browse owner's items if it is public       |
 +-------------------------+-------------------------------------------------------------------------------------+
-| Normal Flow             | - ElasticSearch server has a record of the item in inventory                        |
-|                         | - Friends of owner can also see the item if it is not private                       |
-+-------------------------+-------------------------------------------------------------------------------------+
-| Alternate Flow          |                                                                                     |
-+-------------------------+-------------------------------------------------------------------------------------+
-| Exceptions              |                                                                                     |
-+-------------------------+-------------------------------------------------------------------------------------+
-| Includes                |                                                                                     |
-+-------------------------+-------------------------------------------------------------------------------------+
-| Extends                 |                                                                                     |
-+-------------------------+-------------------------------------------------------------------------------------+
-| Tested By               |                                                                                     |
-+-------------------------+-------------------------------------------------------------------------------------+
-| Related User Storys     | US01.01.01                                                                          |
-|                         | As an owner, I want to remove, edit, or add an item to my inventory that I want to  |
-|                         | share. It will have a name, quantity, quality, category, if I want to share it with |
-|                         | others, and comments.                                                               |
-|                         |                                                                                     |
-+-------------------------+-------------------------------------------------------------------------------------+
-
-+-------------------------+-------------------------------------------------------------------------------------+
-| Title                   | UC1.02.01 - Edit an Item                                                            |
-+=========================+=====================================================================================+
-| Actors                  | Owner                                                                               |
-+-------------------------+-------------------------------------------------------------------------------------+
-| Goal                    | Edit an item to the owner's inventory and change some of the following: Name,       |
-|                         | Quantity, Quality, Category, Private/public status, Comments                        |
-+-------------------------+-------------------------------------------------------------------------------------+
-| Trigger                 | Owner presses edit button item info view                                            |
-+-------------------------+-------------------------------------------------------------------------------------+
-| Precondition            | User has been created and does has a particular item                                |
-+-------------------------+-------------------------------------------------------------------------------------+
-| Postcondition           | User now has the item with edited info in their inventory                           |
-+-------------------------+-------------------------------------------------------------------------------------+
-| Normal Flow             | - ElasticSearch server has a record of the updated item in inventory                |
-|                         | - Friends of owner can also see the updated item if it is not private               |
+| Normal Flow             | - Owner navigates to the inventory view screen and presses the add button           |
+|                         | - Owner fills in all info for the item; some of the fields use bounded values       |
+|                         | such as quality, quantity, category pirvate/public status                           |
+|                         | - Owner clicks save button                                                          |
+|                         | - Application confirms all values are valid                                         |
+|                         | - ElasticSearch server is updated with new item and info                            |
 +-------------------------+-------------------------------------------------------------------------------------+
 | Alternate Flow          |                                                                                     |
 +-------------------------+-------------------------------------------------------------------------------------+
@@ -66,8 +39,64 @@
 |                         | share. It will have a name, quantity, quality, category, if I want to share it with |
 |                         | others, and comments.                                                               |
 |                         |                                                                                     |
+|                         | US01.04.01                                                                          |
+|                         | As an owner, not every item in my inventory will be shared or listed. Items that    |
+|                         | are not to publicly shared will not be. As an owner, I might use them for trades.   |
+|                         |                                                                                     |
+|                         | US01.07.01                                                                          |
+|                         | As an owner, I want the category for an item to be one of 10 relevant categories    |
+|                         | for <THINGS>.                                                                       |
++-------------------------+-------------------------------------------------------------------------------------+
+
++-------------------------+-------------------------------------------------------------------------------------+
+| Title                   | UC1.02.01 - Edit an Item                                                            |
++=========================+=====================================================================================+
+| Actors                  | Owner                                                                               |
++-------------------------+-------------------------------------------------------------------------------------+
+| Goal                    | Edit an item in the owner's inventory and change some of the following: Name,       |
+|                         | Quantity, Quality, Category, Private/public status, Comments                        |
++-------------------------+-------------------------------------------------------------------------------------+
+| Trigger                 | Owner wants to change one of the attributes associated with their item              |
++-------------------------+-------------------------------------------------------------------------------------+
+| Precondition            | - Owner has been created and does not have the particular item                      |
+|                         | - ElasticSearch server has a record of the item                                     |
++-------------------------+-------------------------------------------------------------------------------------+
+| Postcondition           | - ElasticSearch server has a record of the updated item in inventory                |
+|                         | - Friends and owner can also see the updated item (friends if item is public)       |
++-------------------------+-------------------------------------------------------------------------------------+
+| Normal Flow             | - Owner navigates to the inventory view screen and selects the item they wish to    |
+|                         | edit                                                                                |
+|                         | - Owner selects the edit menu option and is brought into an edit dialog             |
+|                         | - Owner edits the fields they deem appropriate and applies changes                  |
+|                         | - Application confirms values and updates ElasticSearch server                      |
++-------------------------+-------------------------------------------------------------------------------------+
+| Alternate Flow          |                                                                                     |
++-------------------------+-------------------------------------------------------------------------------------+
+| Exceptions              | - Issue with server                                                                 |
+|                         | - Invalid values passed into info fields                                            |
+|                         | - Any invalid input                                                                 |
++-------------------------+-------------------------------------------------------------------------------------+
+| Includes                |                                                                                     |
++-------------------------+-------------------------------------------------------------------------------------+
+| Extends                 |                                                                                     |
++-------------------------+-------------------------------------------------------------------------------------+
+| Tested By               |                                                                                     |
++-------------------------+-------------------------------------------------------------------------------------+
+| Related User Storys     | US01.01.01                                                                          |
+|                         | As an owner, I want to remove, edit, or add an item to my inventory that I want to  |
+|                         | share. It will have a name, quantity, quality, category, if I want to share it with |
+|                         | others, and comments.                                                               |
+|                         |                                                                                     |
+|                         | US01.04.01                                                                          |
+|                         | As an owner, not every item in my inventory will be shared or listed. Items that    |
+|                         | are not to publicly shared will not be. As an owner, I might use them for trades.   |
+|                         |                                                                                     |
 |                         | US01.05.01                                                                          |
 |                         | As an owner, I want to edit and modify inventory items.                             |
+|                         |                                                                                     |
+|                         | US01.07.01                                                                          |
+|                         | As an owner, I want the category for an item to be one of 10 relevant categories    |
+|                         | for <THINGS>.                                                                       |
 |                         |                                                                                     |
 +-------------------------+-------------------------------------------------------------------------------------+
 
@@ -78,19 +107,27 @@
 +-------------------------+-------------------------------------------------------------------------------------+
 | Goal                    | Remove an item from the owner's inventory                                           |
 +-------------------------+-------------------------------------------------------------------------------------+
-| Trigger                 | Owner selects remove item action in item info view                                  |
+| Trigger                 | Owner wants to remove an item from their inventory                                  |
 +-------------------------+-------------------------------------------------------------------------------------+
-| Precondition            | User has been created and has a particular item                                     |
+| Precondition            | - Owner has been created and does not have the particular item                      |
+|                         | - ElasticSearch server has a record of the item                                     |
 +-------------------------+-------------------------------------------------------------------------------------+
-| Postcondition           | User no longer has item in their inventory                                          |
-+-------------------------+-------------------------------------------------------------------------------------+
-| Normal Flow             | - ElasticSearch server lists the item as inactive                                   |
-|                         | - Friends of owner can no longer see item.                                          |
+| Postcondition           | - User no longer has item in their inventory                                        |
+|                         | - ElasticSearch server lists the item as inactive                                   |
 |                         | - Trade history containing the item now lists the item as inactive                  |
+|                         | - Any pending trades are now canceled                                               |
++-------------------------+-------------------------------------------------------------------------------------+
+| Normal Flow             | - Owner navigates to the inventory view screen and selects the item they wish to    |
+|                         | remove                                                                              |
+|                         | - Owner selects the remove item menu option                                         |
+|                         | - Owner is presented with a dialog to confirm removal (removal affects trades etc.) |
+|                         | - Owner confirms their itent and removes item                                       |
+|                         | - Application updates the ElasticSearch server                                      |
 +-------------------------+-------------------------------------------------------------------------------------+
 | Alternate Flow          |                                                                                     |
 +-------------------------+-------------------------------------------------------------------------------------+
 | Exceptions              | - Issue with server                                                                 |
+|                         | - Owner selects cancel at the alert dialog                                          |
 +-------------------------+-------------------------------------------------------------------------------------+
 | Includes                |                                                                                     |
 +-------------------------+-------------------------------------------------------------------------------------+
@@ -106,4 +143,64 @@
 |                         | US01.06.01                                                                          |
 |                         | As an owner, I want to delete inventory items.                                      |
 |                         |                                                                                     |
++-------------------------+-------------------------------------------------------------------------------------+
+
++-------------------------+-------------------------------------------------------------------------------------+
+| Title                   | UC1.04.01 - View Inventory                                                          |
++=========================+=====================================================================================+
+| Actors                  |                                                                                     |
++-------------------------+-------------------------------------------------------------------------------------+
+| Goal                    |                                                                                     |
++-------------------------+-------------------------------------------------------------------------------------+
+| Trigger                 |                                                                                     |
++-------------------------+-------------------------------------------------------------------------------------+
+| Precondition            |                                                                                     |
++-------------------------+-------------------------------------------------------------------------------------+
+| Postcondition           |                                                                                     |
++-------------------------+-------------------------------------------------------------------------------------+
+| Normal Flow             |                                                                                     |
+|                         |                                                                                     |
+|                         |                                                                                     |
++-------------------------+-------------------------------------------------------------------------------------+
+| Alternate Flow          |                                                                                     |
++-------------------------+-------------------------------------------------------------------------------------+
+| Exceptions              |                                                                                     |
++-------------------------+-------------------------------------------------------------------------------------+
+| Includes                |                                                                                     |
++-------------------------+-------------------------------------------------------------------------------------+
+| Extends                 |                                                                                     |
++-------------------------+-------------------------------------------------------------------------------------+
+| Tested By               |                                                                                     |
++-------------------------+-------------------------------------------------------------------------------------+
+| Related User Storys     |                                                                                     |
++-------------------------+-------------------------------------------------------------------------------------+
+
++-------------------------+-------------------------------------------------------------------------------------+
+| Title                   | UC1.05.01 - View Item                                                               |
++=========================+=====================================================================================+
+| Actors                  |                                                                                     |
++-------------------------+-------------------------------------------------------------------------------------+
+| Goal                    |                                                                                     |
++-------------------------+-------------------------------------------------------------------------------------+
+| Trigger                 |                                                                                     |
++-------------------------+-------------------------------------------------------------------------------------+
+| Precondition            |                                                                                     |
++-------------------------+-------------------------------------------------------------------------------------+
+| Postcondition           |                                                                                     |
++-------------------------+-------------------------------------------------------------------------------------+
+| Normal Flow             |                                                                                     |
+|                         |                                                                                     |
+|                         |                                                                                     |
++-------------------------+-------------------------------------------------------------------------------------+
+| Alternate Flow          |                                                                                     |
++-------------------------+-------------------------------------------------------------------------------------+
+| Exceptions              |                                                                                     |
++-------------------------+-------------------------------------------------------------------------------------+
+| Includes                |                                                                                     |
++-------------------------+-------------------------------------------------------------------------------------+
+| Extends                 |                                                                                     |
++-------------------------+-------------------------------------------------------------------------------------+
+| Tested By               |                                                                                     |
++-------------------------+-------------------------------------------------------------------------------------+
+| Related User Storys     |                                                                                     |
 +-------------------------+-------------------------------------------------------------------------------------+
