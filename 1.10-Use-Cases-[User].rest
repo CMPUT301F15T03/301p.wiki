@@ -23,7 +23,8 @@
 +---------------------+-----------------------------------------------------------------------------------------+
 | Extends             |  N/A                                                                                    |
 +---------------------+-----------------------------------------------------------------------------------------+
-| Tested By           |  link                                                                                   |
+| Tested By           |  AppSettingsTest.testSettingAutoDownloadModeOff() and                                   |
+|                     |  AppSettingsTest.testSettingAutoDownloadModeOn()                                        |
 +---------------------+-----------------------------------------------------------------------------------------+
 | Related User Story  | US06.05.01                                                                              |
 |                     | As a borrower, if photo downloads are disabled, I want the option of manually choosing  |
@@ -70,7 +71,12 @@
 +---------------------+-----------------------------------------------------------------------------------------+
 | Extends             |  N/A                                                                                    |
 +---------------------+-----------------------------------------------------------------------------------------+
-| Tested By           |  link                                                                                   |
+| Tested By           |  MockFriendsTest.testEditName()                                                         |
+|                     |  MockFriendsTest.testEditAddress()                                                      |
+|                     |  MockFriendsTest.testEditPhoneNumberWithValidNumber()                                   |
+|                     |  MockFriendsTest.testEditPhoneNumberWithInValidNumber()                                 |
+|                     |  MockFriendsTest.testEditEmailWithValidEmail()                                          |
+|                     |  MockFriendsTest.testEditEmailWithInvalidEmail()                                        |
 +---------------------+-----------------------------------------------------------------------------------------+
 | Related User Story  |  N/A                                                                                    |
 +---------------------+-----------------------------------------------------------------------------------------+

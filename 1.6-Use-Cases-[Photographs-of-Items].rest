@@ -11,7 +11,7 @@
 |                         | * Application has access to owner's camera.                                          |
 |                         | * Application has access to owner's photo(s).                                        |
 |                         | * Photograph(s) to be attached already exist in Photos or will be taken on owner's   |
-|                         |   phone.                                                                             |          
+|                         |   phone.                                                                             |
 |                         | * Photograph is under 65536 bytes in size.                                           |
 +-------------------------+--------------------------------------------------------------------------------------+
 | Postcondition           | * Photograph(s) are attached to item.                                                |
@@ -40,7 +40,7 @@
 |                         |            owner's "Camera" application.                                             |
 |                         |     AF3.1.1a. The owner accepts. Normal flow continues.                              |
 |                         |     AF3.1.2a. Owner refuses to let the application access their phone's Camera.      |
-|                         |     Normal flow returns to Step 2.                                                   | 
+|                         |     Normal flow returns to Step 2.                                                   |
 |                         | NF6. The photo(s) are over the required file size limit.                             |
 |                         |     6.1. The application shows a message describing the error and prompts the owner  |
 |                         |     to choose another photo. Normal flow goes back to Step 2.                        |
@@ -76,7 +76,7 @@
 +-------------------------+--------------------------------------------------------------------------------------+
 | Alternate Flow (AF)     | N/A                                                                                  |
 +-------------------------+--------------------------------------------------------------------------------------+
-| Exceptions              | 2. Application cannot retrieve image file from the database. The image is not        | 
+| Exceptions              | 2. Application cannot retrieve image file from the database. The image is not        |
 |                         | displayed.                                                                           |
 +-------------------------+--------------------------------------------------------------------------------------+
 | Includes                | N/A                                                                                  |
@@ -160,7 +160,7 @@
 +-------------------------+-------------------------------------------------------------------------------------+
 | Extends                 |  N/A                                                                                |
 +-------------------------+-------------------------------------------------------------------------------------+
-| Tested By               | link                                                                                |
+| Tested By               |  MockItemPhotosTest.testManualDownloadItemPhotoWhenAutoDownloadDisabled()           |
 +-------------------------+-------------------------------------------------------------------------------------+
 | Related User Story      | US10.01.01                                                                          |
 |                         | As a user, I should be able to specify if I download images or not.                 |
