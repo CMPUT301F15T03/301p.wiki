@@ -14,3 +14,8 @@
 | Mutable user profile field   |A user profile field that can be edited by the user any number of times|
 | Immutable user profile field |A user profile field that is only set when creating the new user, and stays the same thereafter. The user can not then edit it.| 
 ---
+
+# References
+- (http://www.kijiji.ca/) [Kijiji]
+- (http://www.ebay.ca/) [Ebay]
+- (http://www.popphoto.com/gear) [PopPhoto]
