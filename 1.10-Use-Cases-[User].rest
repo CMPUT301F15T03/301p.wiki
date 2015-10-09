@@ -11,9 +11,9 @@
 +---------------------+-----------------------------------------------------------------------------------------+
 | Postcondition       | - The auto download mode flag is set to the value specified by the user.                |
 +---------------------+-----------------------------------------------------------------------------------------+
-| Normal Flow         | - User goes to the settings page and scrolls to the set auto download mode setting.   |                                                       |
-|                     | - User toggles the setting value to the desired value.                                |
-|                     | - The setting value is changed and stored locally.                                     |
+| Normal Flow         | - User goes to the settings page and scrolls to the set auto download mode setting.     | 
+|                     | - User toggles the setting value to the desired value.                                  |
+|                     | - The setting value is changed and stored locally.                                      |
 +---------------------+-----------------------------------------------------------------------------------------+
 | Alternate Flow      |  N/A                                                                                    |
 +---------------------+-----------------------------------------------------------------------------------------+
