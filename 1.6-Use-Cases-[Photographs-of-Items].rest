@@ -168,4 +168,8 @@
 |                         | US09.03.01                                                                          |
 |                         | As a borrower, I should be able to browse the inventories of friends that I         |
 |                         | previously looked at. Cache the inventories of the friends.                         |
+|                         |                                                                                     |
+|                         | US06.05.01                                                                          |
+|                         | As a borrower, if photo downloads are disabled, I want the option of manually       |
+|                         | choosing inventory photos to download.                                              |
 +-------------------------+-------------------------------------------------------------------------------------+
