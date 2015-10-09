@@ -1,6 +1,4 @@
-# Welcome to Team 3's wiki!
-***
-#Project Part 2
+#Photography Trading Post Wiki: Project Part 2
 
 ##Use cases
 * [Inventory](https://github.com/CMPUT301F15T03/301p/wiki/1.1-Use-Cases-%5BInventory%5D)
@@ -27,15 +25,3 @@ Put me here!
 
 ##Glossary
 [Glossary](https://github.com/CMPUT301F15T03/301p/wiki/Glossary-References)
-***
-
-
-* John was here
-
-* Quentin was also here
-
-* This is probably the most useful addition to this file, because Udey wrote it
-
-* Kyle was here. 
-
-* Michelle was here.
