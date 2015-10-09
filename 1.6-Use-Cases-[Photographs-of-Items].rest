@@ -40,7 +40,8 @@
 |                         |     owner's "Camera" application.                                                    |
 |                         |     AF3.1.1a The owner accepts. Normal flow continues.                               |
 |                         |     AF3.1.2a Owner refuses to let the application access their phone's Camera.       |
-|                         |     Normal flow returns to Step 2.                                                   |                         | NF6. The photo(s) are over the required file size limit.                             |
+|                         |     Normal flow returns to Step 2.                                                   |
+|                         | NF6. The photo(s) are over the required file size limit.                             |
 |                         |     6.1 The application shows a message describing the error and prompts the owner   |
 |                         |     to choose another photo. Normal flow goes back to Step 2.                        |
 +-------------------------+--------------------------------------------------------------------------------------+
@@ -54,9 +55,6 @@
 |                         | As an owner, I want to optionally attach photographs of items to the item.           |
 |                         | Photos are optional for items.                                                       |
 +-------------------------+--------------------------------------------------------------------------------------+
-
-
-
 
 | Title                 | UC06.01.01 AttachPhotographsToItem |
 |:----------------------|:---|
