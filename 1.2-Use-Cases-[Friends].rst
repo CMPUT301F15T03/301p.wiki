@@ -26,7 +26,7 @@
 +-------------------------+-------------------------------------------------------------------------------------+
 | Extends                 |                                                                                     |
 +-------------------------+-------------------------------------------------------------------------------------+
-| Tested By               | link                                                                                |
+| Tested By               |                                                                                     |
 +-------------------------+-------------------------------------------------------------------------------------+
 | Related User Story      | US02.01.01                                                                          |
 |                         | As an owner, I want to track people I know. Adding a textual username should be     |
@@ -63,7 +63,7 @@
 +-------------------------+-------------------------------------------------------------------------------------+
 | Extends                 |                                                                                     |
 +-------------------------+-------------------------------------------------------------------------------------+
-| Tested By               | link                                                                                |
+| Tested By               | ``MockFriendsTest.testAddFriend``                                                   |
 +-------------------------+-------------------------------------------------------------------------------------+
 | Related User Story      | US02.02.01                                                                          |
 |                         | As an User, I want to add friends                                                   |
@@ -96,7 +96,7 @@
 +-------------------------+-------------------------------------------------------------------------------------+
 | Extends                 |                                                                                     |
 +-------------------------+-------------------------------------------------------------------------------------+
-| Tested By               | link                                                                                |
+| Tested By               | ``MockFriendsTest.testRemoveFriend``                                                |
 +-------------------------+-------------------------------------------------------------------------------------+
 | Related User Story      | US02.03.01                                                                          |
 |                         | As an owner, I want to remove friends                                               |
@@ -127,55 +127,21 @@
 | Alternate Flow          | :5.1.1: User enters their email                                                      |
 |                         | :5.2.1: User enters their phone number                                               |
 +-------------------------+--------------------------------------------------------------------------------------+
-| Exceptions              | :3.1.1: User enters a username that already exists                                   |
-|                         | :3.1.2: User is propmted to enter a unique username                                  |
-|                         | :3.2.1: User does not enter a username                                               |
-|                         | :3.2.2: User is prompted to enter a unique username                                  |
-|                         | :4.1: User does not enter their city                                                 |
-|                         | :4.2: User is prompted to enter a city                                               |
-|                         | :5.1: User enters neither a email nor a phone number                                 |
-|                         | :5.2: User is prompted to enter an email or phone number                             |
+| Exceptions              | 3.1 User enters a username that already exists                                       |
+|                         |  - User is propmted to enter a unique username                                       |
+|                         | 3.2 User does not enter a username                                                   |
+|                         |  -  User is prompted to enter a unique username                                      |
+|                         | 4.1 User does not enter their city                                                   |
+|                         |  -  User is prompted to enter a city                                                 |
+|                         | 5.1 User does not enter any Contact Information                                      |
+|                         |  - User is prompted to enter an email or phone number                                |
 +-------------------------+--------------------------------------------------------------------------------------+
 | Includes                |                                                                                      |
 +-------------------------+--------------------------------------------------------------------------------------+
 | Extends                 |                                                                                      |
 +-------------------------+--------------------------------------------------------------------------------------+
-| Tested By               | link                                                                                 |
-+-------------------------+--------------------------------------------------------------------------------------+
-| Related User Story      | US02.04.01                                                                           |
-|                         | As an owner or borrower, I will have a profile where by my contact information       |
-|                         | and city are recorded.                                                               |
-+-------------------------+--------------------------------------------------------------------------------------+
-
-+-------------------------+--------------------------------------------------------------------------------------+
-| Title                   | UC2.04.02 Edit an existing profile                                                   |
-+=========================+======================================================================================+
-| Actors                  | User                                                                                 |
-+-------------------------+--------------------------------------------------------------------------------------+
-| Goal                    | Edit the User's existing Profile                                                     |
-+-------------------------+--------------------------------------------------------------------------------------+
-| Trigger                 | User wants to change some information on their profile                               |
-+-------------------------+--------------------------------------------------------------------------------------+
-| Precondition            | User has an existing profile                                                         |
-+-------------------------+--------------------------------------------------------------------------------------+
-| Postcondition           | User's Profile is updated                                                            |
-+-------------------------+--------------------------------------------------------------------------------------+
-| Normal Flow             | 1. User navigates to their Profile.                                                  |
-|                         | 2. User selects "Edit"                                                               |
-|                         | 3. User is presented with his/her profile in editable form                           |
-|                         | 4. User updates their information                                                    |
-|                         | 5. User selects 'save'                                                               |
-+-------------------------+--------------------------------------------------------------------------------------+
-| Alternate Flow          |                                                                                      |
-+-------------------------+--------------------------------------------------------------------------------------+
-| Exceptions              | :4.1: Not all required fields are filled                                             |
-|                         | :4.2: User is prompted to enter the missing information                              |
-+-------------------------+--------------------------------------------------------------------------------------+
-| Includes                |                                                                                      |
-+-------------------------+--------------------------------------------------------------------------------------+
-| Extends                 |                                                                                      |
-+-------------------------+--------------------------------------------------------------------------------------+
-| Tested By               | link                                                                                 |
+| Tested By               | ``MockFriendsTest.testCreateProfile``                                                |
+|                         | ``MockFriendsTest.testCreateDuplicateProfile``                                       |
 +-------------------------+--------------------------------------------------------------------------------------+
 | Related User Story      | US02.04.01                                                                           |
 |                         | As an owner or borrower, I will have a profile where by my contact information       |
@@ -208,7 +174,7 @@
 +-------------------------+--------------------------------------------------------------------------------------+
 | Extends                 |                                                                                      |
 +-------------------------+--------------------------------------------------------------------------------------+
-| Tested By               | link                                                                                 |
+| Tested By               | ``MockFriendsTest.testViewUser``                                                     |
 +-------------------------+--------------------------------------------------------------------------------------+
 | Related User Story      | US02.05.01                                                                           |
 |                         | As an owner, I will be able to view the profile of anyone I know of including        |
