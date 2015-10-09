@@ -40,7 +40,8 @@
 |                         |     owner's "Camera" application.                                                    |
 |                         |     AF3.1.1a The owner accepts. Normal flow continues.                               |
 |                         |     AF3.1.2a Owner refuses to let the application access their phone's Camera.       |
-|                         |     Normal flow returns to Step 2.                                                   | |                         | NF6. The photo(s) are over the required file size limit.                             |
+|                         |     Normal flow returns to Step 2.                                                   | 
+|                         |  NF6. The photo(s) are over the required file size limit.                            |
 |                         |     6.1 The application shows a message describing the error and prompts the owner   |
 |                         |     to choose another photo. Normal flow goes back to Step 2.                        |
 +-------------------------+--------------------------------------------------------------------------------------+
@@ -55,11 +56,6 @@
 |                         | Photos are optional for items.                                                       |
 +-------------------------+--------------------------------------------------------------------------------------+
 
-
-
-
-
-
 +-------------------------+--------------------------------------------------------------------------------------+
 | Title                   | UC06.02.01 ViewItemPhotograph                                                        |
 +=========================+======================================================================================+
@@ -69,9 +65,9 @@
 +-------------------------+--------------------------------------------------------------------------------------+
 | Trigger                 | Owner clicks an item from their own inventory or a friend's inventory view.          |
 +-------------------------+--------------------------------------------------------------------------------------+
-| Precondition            | * Item exists and the photograph is attached to the item.                            |
+| Precondition            | Item exists and the photograph is attached to the item.                              |
 +-------------------------+--------------------------------------------------------------------------------------+
-| Postcondition           | * Owner has the photograph of the item in view.                                      |
+| Postcondition           | Owner has the photograph of the item in view.                                        |
 +-------------------------+--------------------------------------------------------------------------------------+
 | Normal Flow (NF)        | 1. Owner clicks on item's thumbnail photograph.                                      |
 |                         | 2. Image is displayed on the full screen.                                            |
