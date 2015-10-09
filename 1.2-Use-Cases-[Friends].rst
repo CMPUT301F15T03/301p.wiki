@@ -1,22 +1,20 @@
 
 +-------------------------+-------------------------------------------------------------------------------------+
-| Title                   | UC2.01.01 Track another User                                                        |
+| Title                   | UC2.01.01 Keep Track of Friends                                                     |
 +=========================+=====================================================================================+
-| Actors                  | User, Other User                                                                    |
+| Actors                  | User                                                                                |
 +-------------------------+-------------------------------------------------------------------------------------+
-| Goal                    | Add Other User to User's Favourites List                                            |
+| Goal                    | Keep track of Friends in one place                                                  |
 +-------------------------+-------------------------------------------------------------------------------------+
-| Trigger                 | User wants to track Other User                                                      |
+| Trigger                 | User wants to keep track of friends                                                 |
 +-------------------------+-------------------------------------------------------------------------------------+
-| Precondition            | - Other User exists                                                                 |
-|                         | - Other User is not in User's Favourites                                            |
+| Precondition            | - User exists                                                                       |
+|                         | - User has some Friends                                                             |
 +-------------------------+-------------------------------------------------------------------------------------+
 | Postcondition           | Other User is added to User's Favourites                                            |
 +-------------------------+-------------------------------------------------------------------------------------+
-| Normal Flow             | 1. User searches for Other User                                                     |
-|                         | 2. User selects Other User                                                          |
-|                         | 3. User selects "Add to Favourites"                                                 |
-|                         | 4. Other User is added to User's Favourites list.                                   |
+| Normal Flow             | 1. User navigates to Friends                                                        |
+|                         | 2. User can see all of their Friends in one place                                   |
 +-------------------------+-------------------------------------------------------------------------------------+
 | Alternate Flow          |                                                                                     |
 +-------------------------+-------------------------------------------------------------------------------------+
@@ -26,7 +24,7 @@
 +-------------------------+-------------------------------------------------------------------------------------+
 | Extends                 |                                                                                     |
 +-------------------------+-------------------------------------------------------------------------------------+
-| Tested By               |                                                                                     |
+| Tested By               | ``MockFriendsTest.testUserCanSeeFriends``                                           |
 +-------------------------+-------------------------------------------------------------------------------------+
 | Related User Story      | US02.01.01                                                                          |
 |                         | As an owner, I want to track people I know. Adding a textual username should be     |
