@@ -14,13 +14,19 @@
 ##Test Cases
 [Test Cases](https://github.com/CMPUT301F15T03/301p/tree/master/CMPUT301F15T03/app/src/androidTest/java/com/cmput301f15t03/dreamteamsupreme/cmput301f15t03)
 
-
-##Glossary
-[Glossary](https://github.com/CMPUT301F15T03/301p/wiki/Glossary-References)
+##UI Mockups
+Put me here!
 
 ##Example storyboard
 [Storyboard](https://github.com/CMPUT301F15T03/301p/blob/master/docs/storyboard.pdf)
 
+##Release Planning
+* [Project part 4](https://github.com/CMPUT301F15T03/301p/milestones/Project%20Part%204)
+* [Project part 5](https://github.com/CMPUT301F15T03/301p/milestones/Project%20Part%205)
+
+
+##Glossary
+[Glossary](https://github.com/CMPUT301F15T03/301p/wiki/Glossary-References)
 ***
 
 
