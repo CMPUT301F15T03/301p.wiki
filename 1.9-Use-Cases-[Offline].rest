@@ -3,10 +3,10 @@
 +=========================+======================================================================================+
 | Actors                  | Owner                                                                                |
 +-------------------------+--------------------------------------------------------------------------------------+
-| Goal                    | While offline, owner can create inventory items. Once online, application and        |
-|                         | expense information will be pushed online.                                           |
+| Goal                    | While offline, owner can create inventory items. Items will be pushed online once    |
+|                         | there is connectivity.                                                               |
 +-------------------------+--------------------------------------------------------------------------------------+
-| Trigger                 | Owner adds an item to their inventory but has no online connectivity                 |
+| Trigger                 | Owner adds an item to their inventory but has no online connectivity.                |
 +-------------------------+--------------------------------------------------------------------------------------+
 | Precondition            | Owner is a pre-existing user to the application.                                     |
 +-------------------------+--------------------------------------------------------------------------------------+
@@ -19,7 +19,6 @@
 |                         |    connectivity is gained.                                                           |
 |                         | 3. Owner confirms that they have read the message and continues to use the           |
 |                         |    application or exits.                                                             |
-|                         | 4. The owner confirms yes on the dialog and the item is deleted.                     |
 +-------------------------+--------------------------------------------------------------------------------------+
 | Alternate Flow (AF)     | N/A                                                                                  |
 +-------------------------+--------------------------------------------------------------------------------------+
