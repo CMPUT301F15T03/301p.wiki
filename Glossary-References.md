@@ -31,6 +31,8 @@ Define any special terminology in the application domain (i.e., not programming 
 | Counter Offer                | See "Counter Trade" |
 | Closed (Trade)               | A trade which is no longer available to Accept or Decline|
 | Open (Trade)                 | A trade which is currently available and can be Accepted or Declined|
+| Local/Local Storage          | Phone's internal persistant storage|
+
 ---
 
 # References
