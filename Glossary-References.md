@@ -18,6 +18,12 @@ Define any special terminology in the application domain (i.e., not programming 
 | Immutable user profile field |A user profile field that is only set when creating the new user, and stays the same thereafter. The user can not then edit it. Examples: unique user ID (tentative).|
 | Inventory                    |A collection of items owned by a User |
 | Item                         |An object owned by a User |
+| Item Quantity                |The number of things the item contains, ie) cannon lens x 50 could be one item|
+| Item Quality                 |One of ten distinct qualities for an item, this indicate the items condition state; pristine, good, moderately used, would all be examples of an item's quality |
+| Item Category                | The type of <Thing> that the item is, for photography a valid category would be lenses, or flash for example. This should be a generic identifier for the type of photography equipment the item represents that should blur the line between photography equipment and its unique identifier or name |
+| Item private/public status   | If an item is private then it should only be in the viewable scope of the owner who has it in thier inventory. If an item is public then the item can be viewed by both the Owner and friends of the owner |
+| Item Comments                | Blocks of text that can be edited by the owner and viewed by the user that can help to convery further details about the item |
+| ElasticSearch Server         | This is the webserver external to our application that will be used for persistance of data, Applications will poll this server for updates to their local data |
 | Trade                        |An offer to exchange items between a Borrower and an Owner|
 | Counter Trade                |A trade offer made in response to another trade|
 | Counter Offer                | See "Counter Trade" |
