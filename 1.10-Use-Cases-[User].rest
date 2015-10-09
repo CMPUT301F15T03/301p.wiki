@@ -11,8 +11,8 @@
 +---------------------+-----------------------------------------------------------------------------------------+
 | Postcondition       | - The auto download mode flag is set to the value specified by the user.                |
 +---------------------+-----------------------------------------------------------------------------------------+
-| Normal Flow         | 1.1 User goes to the settings page and scrolls to the 'Automatically download           |
-|                     |     inventory items' images' setting.                                                   |
+| Normal Flow         | 1.1 User goes to the settings page and scrolls to the *automatically download inventory |
+|                     |     items' images* setting.                                                             |
 |                     | 1.2 User toggles the setting value to the desired value.                                |
 |                     | 2. The setting value is changed and stored locally.                                     |
 +---------------------+-----------------------------------------------------------------------------------------+
