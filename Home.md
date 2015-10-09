@@ -27,15 +27,3 @@ Put me here!
 
 ##Glossary
 [Glossary](https://github.com/CMPUT301F15T03/301p/wiki/Glossary-References)
-***
-
-
-* John was here
-
-* Quentin was also here
-
-* This is probably the most useful addition to this file, because Udey wrote it
-
-* Kyle was here. 
-
-* Michelle was here.
