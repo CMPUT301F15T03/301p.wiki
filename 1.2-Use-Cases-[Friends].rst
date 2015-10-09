@@ -118,14 +118,23 @@
 +-------------------------+--------------------------------------------------------------------------------------+
 | Normal Flow             | 1. User opens app for the first time                                                 |
 |                         | 2. User is prompted to enter their information                                       |
-|                         | 3. User enters the required information                                              |
-|                         | 4. User presses the confirm button                                                   |
-|                         | 5. User's Profile is created.                                                        |
+|                         | 3. User enters a unique username                                                     |
+|                         | 4. User enters their city                                                            |
+|                         | 5. User enters their email and phone number                                          |
+|                         | 6. User presses the confirm button                                                   |
+|                         | 7. User's Profile is created.                                                        |
 +-------------------------+--------------------------------------------------------------------------------------+
-| Alternate Flow          |                                                                                      |
+| Alternate Flow          | 5.1.1 User enters their email                                                        |
+|                         | 5.2.1 User enters their phone number                                                 |
 +-------------------------+--------------------------------------------------------------------------------------+
-| Exceptions              | 3.1 User does not enter all required information                                     |
-|                         | 3.2 User is prompted to enter the missing information                                |
+| Exceptions              | 3.1.1 User enters a username that already exists                                     |
+|                         | 3.1.2 User is propmted to enter a unique username                                    |
+|                         | 3.2.1 User does not enter a username                                                 |
+|                         | 3.2.2 User is prompted to enter a unique username                                    |
+|                         | 4.1 User does not enter their city                                                   |
+|                         | 4.2 User is prompted to enter a city                                                 |
+|                         | 5.1 User enters neither a email nor a phone number                                   |
+|                         | 5.2 User is prompted to enter an email or phone number                               |
 +-------------------------+--------------------------------------------------------------------------------------+
 | Includes                |                                                                                      |
 +-------------------------+--------------------------------------------------------------------------------------+
