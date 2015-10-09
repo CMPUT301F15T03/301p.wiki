@@ -14,7 +14,7 @@
 |                         | created offline.                                                                     |
 +-------------------------+--------------------------------------------------------------------------------------+
 | Normal Flow (NF)        | 1. Owner creates a new item, but does not have online connectivity.                  |
-|                         | 2. The applications displays a message to inform the user of the lack of connectivity| 
+|                         | 2. The applications displays a message to inform the user of the lack of connectivity|
 |                         |    but that the item details have been saved and will be updated online once         |
 |                         |    connectivity is gained.                                                           |
 |                         | 3. Owner confirms that they have read the message and continues to use the           |
@@ -31,6 +31,6 @@
 | Tested By               | MockItemPhotosTest.testCreateItemsOffline();                                         |
 +-------------------------+--------------------------------------------------------------------------------------+
 | Related User Story      | US09.01.01                                                                           |
-|                         | As an owner, I want to make inventory items while offline, and push application and  |
-|                         | expense information online once I get connectivity.                                  |
+|                         | As an owner, I want to make inventory items while offline, and push changes once I   |
+|                         | get connectivity.                                                                    |
 +-------------------------+--------------------------------------------------------------------------------------+
