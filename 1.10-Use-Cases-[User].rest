@@ -43,15 +43,15 @@
 +---------------------+-----------------------------------------------------------------------------------------+
 | Postcondition       | The edited mutable field(s) are changed to the newly specified values.                  |
 +---------------------+-----------------------------------------------------------------------------------------+
-| Normal Flow         | 1.1 User goes to the settings page.                                                     |
+| Normal Flow         | 1.1 User goes to their profile page.                                                     |
 |                     | 1.2 User presses on the options button, and picks the edit profile option.              |
-|                     | 2.  All of the users mutable fields are displayed in a form format.                     |
+|                     | 2.  All of the user's mutable fields are displayed in a form format.                     |
 |                     | 3.1 User edits the fields that they want to.                                            |
 |                     | 3.2 User hits the save button.                                                          |
 |                     | 4.1 The new values are validated.                                                       |
 |                     | 4.2 Upon successful validation, the updated values are sent to the ElasticSearch server.|
 |                     | 4.3 A toast is shown to notify the user of a successful update.                         |
-|                     | 4.4 The app returns to the settings page.                                               |
+|                     | 4.4 The app returns to the profile page.                                               |
 +---------------------+-----------------------------------------------------------------------------------------+
 | Alternate Flow      |  N/A                                                                                    |
 +---------------------+-----------------------------------------------------------------------------------------+
