@@ -27,16 +27,16 @@
      inkscape:pageopacity="0.0"
      inkscape:pageshadow="2"
      inkscape:zoom="0.16"
-     inkscape:cx="2929.5957"
-     inkscape:cy="-2390.8378"
+     inkscape:cx="2331.7076"
+     inkscape:cy="888.74721"
      inkscape:document-units="px"
-     inkscape:current-layer="layer1"
+     inkscape:current-layer="g4779"
      showgrid="false"
-     inkscape:window-width="1280"
-     inkscape:window-height="755"
-     inkscape:window-x="278"
-     inkscape:window-y="209"
-     inkscape:window-maximized="0" />
+     inkscape:window-width="1440"
+     inkscape:window-height="851"
+     inkscape:window-x="0"
+     inkscape:window-y="23"
+     inkscape:window-maximized="1" />
   <metadata
      id="metadata7">
     <rdf:RDF>
@@ -285,10 +285,10 @@
          y="342.16406" />
     </g>
     <g
-       id="g7163">
+       id="g4779"
+       transform="translate(251.42857,-2114.2858)">
       <g
-         transform="translate(251.42857,-2114.2858)"
-         id="g4779">
+         id="g6786">
         <rect
            y="1759.0968"
            x="1765.7456"
@@ -423,20 +423,20 @@
            width="667.14288"
            height="94.285713"
            x="1801.4286"
-           y="1283.7908" />
+           y="1233.7908" />
         <text
            xml:space="preserve"
            style="font-style:normal;font-weight:normal;font-size:40px;line-height:125%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
            x="1802.8571"
-           y="1260.9336"
+           y="1216.9336"
            id="text4763"
            sodipodi:linespacing="125%"><tspan
              sodipodi:role="line"
              id="tspan4765"
              x="1802.8571"
-             y="1260.9336">Address</tspan></text>
+             y="1216.9336">City</tspan></text>
         <rect
-           y="1480.9336"
+           y="1382.9336"
            x="1801.4286"
            height="94.285713"
            width="667.14288"
@@ -446,13 +446,13 @@
            xml:space="preserve"
            style="font-style:normal;font-weight:normal;font-size:40px;line-height:125%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
            x="1798.5714"
-           y="1458.0764"
+           y="1368.0764"
            id="text4769"
            sodipodi:linespacing="125%"><tspan
+             id="tspan6771"
              sodipodi:role="line"
-             id="tspan4771"
              x="1798.5714"
-             y="1458.0764">Contact info</tspan></text>
+             y="1368.0764">Email</tspan></text>
         <rect
            style="fill:#00ff00;fill-opacity:1"
            id="rect4773"
@@ -471,6 +471,24 @@
              id="tspan4777"
              x="2301.4285"
              y="1703.7908">Save!</tspan></text>
+        <rect
+           style="fill:#cccccc;fill-opacity:1"
+           id="rect6776"
+           width="667.14288"
+           height="94.285713"
+           x="1799.2189"
+           y="1537.6132" />
+        <text
+           sodipodi:linespacing="125%"
+           id="text6778"
+           y="1522.756"
+           x="1796.3617"
+           style="font-style:normal;font-weight:normal;font-size:40px;line-height:125%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+           xml:space="preserve"><tspan
+             id="tspan6782"
+             y="1522.756"
+             x="1796.3617"
+             sodipodi:role="line">Phone Number</tspan></text>
       </g>
     </g>
     <g
@@ -4662,5 +4680,150 @@
              width="692.96466"
              id="rect7149" /></flowRegion><flowPara
            id="flowPara7151">Traded to &lt;&lt;User XYZ&gt;&gt;</flowPara></flowRoot>    </g>
+    <rect
+       y="2168.5352"
+       x="4608.5347"
+       height="77.144745"
+       width="742.85907"
+       id="rect6690"
+       style="fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:0.99809605px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+    <rect
+       y="1193.4133"
+       x="4609.7188"
+       height="35.122551"
+       width="741.67371"
+       id="rect6692"
+       style="fill:#000000;fill-opacity:1" />
+    <text
+       sodipodi:linespacing="125%"
+       id="text6694"
+       y="1219.9645"
+       x="5185.6782"
+       style="font-style:normal;font-weight:normal;font-size:40px;line-height:125%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#38c9ff;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       xml:space="preserve"><tspan
+         style="font-size:35px"
+         y="1219.9645"
+         x="5185.6782"
+         id="tspan6696"
+         sodipodi:role="line">12:00 PM</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:40px;line-height:125%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#38c9ff;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       x="4617.1069"
+       y="1219.9645"
+       id="text6698"
+       sodipodi:linespacing="125%"><tspan
+         sodipodi:role="line"
+         id="tspan6700"
+         x="4617.1069"
+         y="1219.9645"
+         style="font-size:35px">Carrier</tspan></text>
+    <path
+       transform="matrix(0.83135418,0,0,0.84421167,4664.5483,1348.4944)"
+       inkscape:transform-center-y="-10.321842"
+       d="m 391.42856,977.74154 21.17709,36.67976 21.1771,36.6799 -42.35419,0 -42.35419,0 21.17709,-36.6799 z"
+       inkscape:randomized="0"
+       inkscape:rounded="0"
+       inkscape:flatsided="false"
+       sodipodi:arg2="-0.52359878"
+       sodipodi:arg1="-1.5707963"
+       sodipodi:r2="24.453203"
+       sodipodi:r1="48.906406"
+       sodipodi:cy="1026.6479"
+       sodipodi:cx="391.42856"
+       sodipodi:sides="3"
+       id="path6702"
+       style="fill:#ffffff;fill-opacity:1"
+       sodipodi:type="star" />
+    <rect
+       y="2177.1074"
+       x="5197.1069"
+       height="57.142857"
+       width="57.142857"
+       id="rect6704"
+       style="fill:#ffffff;fill-opacity:1" />
+    <path
+       inkscape:transform-center-x="10.321837"
+       sodipodi:type="star"
+       style="fill:#ffffff;fill-opacity:1"
+       id="path6706"
+       sodipodi:sides="3"
+       sodipodi:cx="391.42856"
+       sodipodi:cy="1026.6479"
+       sodipodi:r1="48.906406"
+       sodipodi:r2="24.453203"
+       sodipodi:arg1="-1.5707963"
+       sodipodi:arg2="-0.52359878"
+       inkscape:flatsided="false"
+       inkscape:rounded="0"
+       inkscape:randomized="0"
+       d="m 391.42856,977.74154 21.17709,36.67976 21.1771,36.6799 -42.35419,0 -42.35419,0 21.17709,-36.6799 z"
+       transform="matrix(0,-0.83135418,0.84421167,0,3871.8273,2534.9041)" />
+    <rect
+       style="fill:#ffffff;fill-opacity:1"
+       id="rect6708"
+       width="43.436581"
+       height="10.101529"
+       x="4634.7993"
+       y="1269.8105" />
+    <text
+       sodipodi:linespacing="125%"
+       id="text6710"
+       y="1297.1506"
+       x="4707.4727"
+       style="font-style:normal;font-weight:normal;font-size:60px;line-height:125%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       xml:space="preserve"><tspan
+         y="1297.1506"
+         x="4707.4727"
+         id="tspan6712"
+         sodipodi:role="line">Canon T1i</tspan></text>
+    <path
+       transform="matrix(0.49263842,0,0,0.39584147,4141.0994,787.09537)"
+       inkscape:transform-center-x="5.3590936"
+       d="m 964.21766,1226.6479 90.10194,-52.0204 0,104.0409 z"
+       inkscape:randomized="0"
+       inkscape:rounded="0"
+       inkscape:flatsided="true"
+       sodipodi:arg2="4.1887902"
+       sodipodi:arg1="3.1415927"
+       sodipodi:r2="30.033995"
+       sodipodi:r1="60.067989"
+       sodipodi:cy="1226.6479"
+       sodipodi:cx="1024.2856"
+       sodipodi:sides="3"
+       id="path6714"
+       style="fill:#ffffff;fill-opacity:1"
+       sodipodi:type="star" />
+    <rect
+       y="1229.3134"
+       x="4611.2412"
+       height="932.59344"
+       width="734.85577"
+       id="rect6716"
+       style="fill:#00ff00;fill-opacity:1" />
+    <g
+       transform="matrix(6.6822165,-7.1547759,6.4130479,5.9894783,-5095.8775,-6824.6639)"
+       id="g6718">
+      <rect
+         style="fill:#000000;fill-opacity:1"
+         id="rect6720"
+         width="67.14286"
+         height="38.57143"
+         x="30"
+         y="1485.2194" />
+      <rect
+         style="fill:#000000;fill-opacity:1"
+         id="rect6722"
+         width="20"
+         height="14.285714"
+         x="54.285713"
+         y="1476.6479" />
+      <circle
+         style="fill:#ffffff;fill-opacity:1"
+         id="circle6724"
+         cx="65"
+         cy="1504.505"
+         r="10.714286" />
+    </g>
   </g>
 </svg>
