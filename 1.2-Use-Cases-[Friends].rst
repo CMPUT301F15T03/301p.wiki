@@ -11,7 +11,7 @@
 | Precondition            | - User exists                                                                       |
 |                         | - User has some Friends                                                             |
 +-------------------------+-------------------------------------------------------------------------------------+
-| Postcondition           | Other User is added to User's Favourites                                            |
+| Postcondition           | User can see all their friends in one place.                                        |
 +-------------------------+-------------------------------------------------------------------------------------+
 | Normal Flow             | 1. User navigates to Friends                                                        |
 |                         | 2. User can see all of their Friends in one place                                   |
