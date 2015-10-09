@@ -11,9 +11,9 @@
 +---------------------+-----------------------------------------------------------------------------------------+
 | Postcondition       | - The auto download mode flag is set to the value specified by the user.                |
 +---------------------+-----------------------------------------------------------------------------------------+
-| Normal Flow         | - User goes to the settings page and scrolls to the set auto download mode setting.     | 
-|                     | - User toggles the setting value to the desired value.                                  |
-|                     | - The setting value is changed and stored locally.                                      |
+| Normal Flow         | 1.1 User goes to the settings page and scrolls to the set auto download mode setting.   |
+|                     | 1.2 User toggles the setting value to the desired value.                                |
+|                     | 2.  The setting value is changed and stored locally.                                    |
 +---------------------+-----------------------------------------------------------------------------------------+
 | Alternate Flow      |  N/A                                                                                    |
 +---------------------+-----------------------------------------------------------------------------------------+
@@ -25,7 +25,52 @@
 +---------------------+-----------------------------------------------------------------------------------------+
 | Tested By           |  link                                                                                   |
 +---------------------+-----------------------------------------------------------------------------------------+
-| Related User Story  | US05.05.01                                                                              |
+| Related User Story  | US06.05.01                                                                              |
 |                     | As a borrower, if photo downloads are disabled, I want the option of manually choosing  |
 |                     | inventory photos to download.                                                           |
++---------------------+-----------------------------------------------------------------------------------------+
+
++---------------------+-----------------------------------------------------------------------------------------+
+| Title               | UC10.02.01 - EditProfile                                                                |
++=====================+=========================================================================================+
+| Actors              | User                                                                                    |
++---------------------+-----------------------------------------------------------------------------------------+
+| Goal                | Edit the mutable fields in a user's profile.                                            |
++---------------------+-----------------------------------------------------------------------------------------+
+| Trigger             | User wants to edit one or more mutable fields of their profile.                         |
++---------------------+-----------------------------------------------------------------------------------------+
+| Precondition        | The user exists on the ElasticSearch database.                                          |
++---------------------+-----------------------------------------------------------------------------------------+
+| Postcondition       | The edited mutable field(s) are changed to the newly specified values.                  |
++---------------------+-----------------------------------------------------------------------------------------+
+| Normal Flow         | 1.1 User goes to the settings page.                                                     |
+|                     | 1.2 User presses on the options button, and picks the edit profile option.              |
+|                     | 2.  All of the users mutable fields are displayed in a form format.                     |
+|                     | 3.1 User edits the fields that they want to.                                            |
+|                     | 3.2 User hits the save button.                                                          |
+|                     | 4.1 The new values are validated.                                                       |
+|                     | 4.2 Upon successful validation, the updated values are sent to the ElasticSearch server.|
+|                     | 4.3 A toast is shown to notify the user of a successful update.                         |
+|                     | 4.4 The app returns to the settings page.                                               |
++---------------------+-----------------------------------------------------------------------------------------+
+| Alternate Flow      |  N/A                                                                                    |
++---------------------+-----------------------------------------------------------------------------------------+
+| Exceptions          | 4.1 The validation of new values fails.                                                 |
+|                     |    - A toast is shown saying that some edited fields have invalid values.               |
+|                     |    - The incorrect values are highlighted to show that a correction is needed. The error|
+|                     |      reason is displayed near the field as well.                                        |
+|                     |    - Continue with step 3.1 above.                                                      |
+|                     | 4.2 The user is offline.                                                                |
+|                     |     - A toast is shown to notify the user that they are offline, and the settings will  |
+|                     |       be updated the next time they go online; the new values are stored locally.       |
+|                     |     - The app returns to step 4.4                                                       |
+|                     |     - The new values are pushed to the server the next time the user goes online.       |
++---------------------+-----------------------------------------------------------------------------------------+
+| Includes            |  N/A                                                                                    |
++---------------------+-----------------------------------------------------------------------------------------+
+| Extends             |  N/A                                                                                    |
++---------------------+-----------------------------------------------------------------------------------------+
+| Tested By           |  link                                                                                   |
++---------------------+-----------------------------------------------------------------------------------------+
+| Related User Story  |  N/A                                                                                    |
 +---------------------+-----------------------------------------------------------------------------------------+
