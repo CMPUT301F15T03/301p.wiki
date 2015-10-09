@@ -16,6 +16,6 @@
 ---
 
 # References
-- (http://www.kijiji.ca/) [Kijiji]
-- (http://www.ebay.ca/) [Ebay]
-- (http://www.popphoto.com/gear) [PopPhoto]
+- [Kijiji](http://www.kijiji.ca/) 
+- [Ebay](http://www.ebay.ca/)
+- [PopPhoto](http://www.popphoto.com/gear) 
