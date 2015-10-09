@@ -24,11 +24,13 @@ Define any special terminology in the application domain (i.e., not programming 
 | Item private/public status   | If an item is private then it should only be in the viewable scope of the owner who has it in thier inventory. If an item is public then the item can be viewed by both the Owner and friends of the owner |
 | Item Comments                | Blocks of text that can be edited by the owner and viewed by the user that can help to convery further details about the item |
 | ElasticSearch Server         | This is the webserver external to our application that will be used for persistance of data, Applications will poll this server for updates to their local data |
-| Trade                        |An offer to exchange items between a Borrower and an Owner|
-| Counter Trade                |A trade offer made in response to another trade|
+| Browse                       | "to look over or through an aggregate of things casually especially in search of something of interest" - Meriam Webster; in the context of our application this is meant to be a verb used in relation to the item inventory. A user can browse the inventory of a friend |
+| Application                  | The package the trading program will be presented under, contains all core libraries and interfaces. For our application, the package will be in the form of an android apk |
+| Trade                        | An offer to exchange items between a Borrower and an Owner|
+| Counter Trade                | A trade offer made in response to another trade|
 | Counter Offer                | See "Counter Trade" |
-| Closed (Trade)               |A trade which is no longer available to Accept or Decline|
-| Open (Trade)                 |A trade which is currently available and can be Accepted or Declined|
+| Closed (Trade)               | A trade which is no longer available to Accept or Decline|
+| Open (Trade)                 | A trade which is currently available and can be Accepted or Declined|
 ---
 
 # References
