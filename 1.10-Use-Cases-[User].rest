@@ -78,5 +78,5 @@
 |                     |  MockFriendsTest.testEditEmailWithValidEmail()                                          |
 |                     |  MockFriendsTest.testEditEmailWithInvalidEmail()                                        |
 +---------------------+-----------------------------------------------------------------------------------------+
-| Related User Story  |  N/A                                                                                    |
+| Related User Story  |  10.02.01 As a user, I should be able to edit my profile.                               |
 +---------------------+-----------------------------------------------------------------------------------------+
