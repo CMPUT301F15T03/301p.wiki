@@ -26,6 +26,11 @@ Define any special terminology in the application domain (i.e., not programming 
 | ElasticSearch Server         | This is the webserver external to our application that will be used for persistance of data, Applications will poll this server for updates to their local data |
 | Browse                       | "to look over or through an aggregate of things casually especially in search of something of interest" - Meriam Webster; in the context of our application this is meant to be a verb used in relation to the item inventory. A user can browse the inventory of a friend |
 | Application                  | The package the trading program will be presented under, contains all core libraries and interfaces. For our application, the package will be in the form of an android apk |
+| Invalid Value                | A value for an item attribute that does not conform to the guidelines of the application, an invalid category choide for example |
+| Edit item                    | The ability for the owner to go back to an item and change its non-final attributes such as category, and condition |
+| Remove item                  | To delete the reference of an item from a user's inventory |
+| Item active/inactive state   | if an item is listed as inactive this means the item has been delisted or removed from the user's inventory; active indicates that the item is still in the users inventory and is still active in any pending trades |
+| ListView                     | a data structure that references a view element in the Android sdk |
 | Trade                        | An offer to exchange items between a Borrower and an Owner|
 | Counter Trade                | A trade offer made in response to another trade|
 | Counter Offer                | See "Counter Trade" |

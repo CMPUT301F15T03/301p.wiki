@@ -13,7 +13,7 @@
 [Test Cases](https://github.com/CMPUT301F15T03/301p/tree/master/CMPUT301F15T03/app/src/androidTest/java/com/cmput301f15t03/dreamteamsupreme/cmput301f15t03)
 
 ##UI Mockups
-Put me here!
+[Mockups](https://github.com/CMPUT301F15T03/301p/blob/master/docs/mockups/mockups.pdf)
 
 ##Example storyboard
 [Storyboard](https://github.com/CMPUT301F15T03/301p/blob/master/docs/storyboard.pdf)
