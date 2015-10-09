@@ -11,8 +11,8 @@
 | Owner                        |A User that has leant an item to another User|
 | Username                     |A textual String that uniquely identifies a User|
 | Offline                      |No network connectivity|
-| Mutable user profile field   |A user profile field that can be edited by the user any number of times|
-| Immutable user profile field |A user profile field that is only set when creating the new user, and stays the same thereafter. The user can not then edit it.| 
+| Mutable user profile field   |A user profile field that can be edited by the user any number of times. Examples: Name, phone number, address (tentative).|
+| Immutable user profile field |A user profile field that is only set when creating the new user, and stays the same thereafter. The user can not then edit it. Examples: unique user ID (tentative).| 
 ---
 
 # References
