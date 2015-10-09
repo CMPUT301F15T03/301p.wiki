@@ -1,6 +1,4 @@
-# Welcome to Team 3's wiki!
-***
-#Project Part 2
+#Photography Trading Post Wiki: Project Part 2
 
 ##Use cases
 * [Inventory](https://github.com/CMPUT301F15T03/301p/wiki/1.1-Use-Cases-%5BInventory%5D)
