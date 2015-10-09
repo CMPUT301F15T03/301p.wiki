@@ -9,9 +9,9 @@
 | Trigger                 | User wants to track Other User                                                      |
 +-------------------------+-------------------------------------------------------------------------------------+
 | Precondition            | - Other User exists                                                                 |
-|                         | - Other User is not in User's Favourites List                                       |
+|                         | - Other User is not in User's Favourites                                            |
 +-------------------------+-------------------------------------------------------------------------------------+
-| Postcondition           | Other User is added to User's Favourites List                                       |
+| Postcondition           | Other User is added to User's Favourites                                            |
 +-------------------------+-------------------------------------------------------------------------------------+
 | Normal Flow             | 1. User searches for Other User                                                     |
 |                         | 2. User selects Other User                                                          |
@@ -45,15 +45,19 @@
 | Precondition            | - Friend exists                                                                     |
 |                         | - Friend is not a member of User's Friends list                                     |
 +-------------------------+-------------------------------------------------------------------------------------+
-| Postcondition           | Other User is added to User's Friend List                                           |
+| Postcondition           | User is Friends with Other User                                                     |
 +-------------------------+-------------------------------------------------------------------------------------+
 | Normal Flow             | 1. User navigates to a the profile of Other User                                    |
 |                         | 2. User selects "Add Friend"                                                        |
-|                         | 3. Other User is added to User's Friend List                                        |
+|                         | 3. A Friend Request is sent to Other User                                           |
+|                         | 4. Other User opens his/her Friend Requests                                         |
+|                         | 5. Other User accepts the Friend Request                                            |
+|                         | 6. User and Other User are now Friends                                              |
 +-------------------------+-------------------------------------------------------------------------------------+
 | Alternate Flow          |                                                                                     |
 +-------------------------+-------------------------------------------------------------------------------------+
-| Exceptions              |                                                                                     |
+| Exceptions              | 5.1 Other User Declines the Friend Request                                          |
+|                         | 5.2 User is not Friends with Other User                                             |
 +-------------------------+-------------------------------------------------------------------------------------+
 | Includes                |                                                                                     |
 +-------------------------+-------------------------------------------------------------------------------------+
@@ -75,13 +79,14 @@
 | Trigger                 | User wants to remove a Friend                                                       |
 +-------------------------+-------------------------------------------------------------------------------------+
 | Precondition            | - Friend exists                                                                     |
-|                         | - Friend is a member of User's Friends list                                         |
+|                         | - User is friends with Friend                                                       |
 +-------------------------+-------------------------------------------------------------------------------------+
-| Postcondition           | Friend is removed from Users Friend List                                            |
+| Postcondition           | User is no longer Friends with Friend                                               |
 +-------------------------+-------------------------------------------------------------------------------------+
 | Normal Flow             | 1. User navigates to the Friend List                                                |
 |                         | 2. User selects the Friend to be removed from the list.                             |
 |                         | 3. User presses the "unfriend" button                                               |
+|                         | 4. User is no longer Friends with Friend                                            |
 +-------------------------+-------------------------------------------------------------------------------------+
 | Alternate Flow          |                                                                                     |
 +-------------------------+-------------------------------------------------------------------------------------+
