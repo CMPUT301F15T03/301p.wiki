@@ -37,7 +37,8 @@ Define any special terminology in the application domain (i.e., not programming 
 | Closed (Trade)               | A trade which is no longer available to Accept or Decline|
 | Open (Trade)                 | A trade which is currently available and can be Accepted or Declined|
 | Local/Local Storage          | Phone's internal persistant storage|
-
+| Filter                       | A label or string provided to refine a search |
+  
 ---
 
 # References
