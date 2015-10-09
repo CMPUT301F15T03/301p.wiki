@@ -38,8 +38,10 @@ Define any special terminology in the application domain (i.e., not programming 
 | Open (Trade)                 | A trade which is currently available and can be Accepted or Declined|
 | Local/Local Storage          | Phone's internal persistant storage|
 | Filter                       | A label or string provided to refine a search |
+| Textual Query                | A word or string provided to a filter in the refinement of a search  |
+| Cache                        | A local storage of non-local data. |
   
----
+--- 
 
 # References
 - [Kijiji](http://www.kijiji.ca/)
