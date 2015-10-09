@@ -40,8 +40,7 @@
 |                         |     owner's "Camera" application.                                                    |
 |                         |     AF3.1.1a The owner accepts. Normal flow continues.                               |
 |                         |     AF3.1.2a Owner refuses to let the application access their phone's Camera.       |
-|                         |     Normal flow returns to Step 2.                                                   |
-|                         | NF6. The photo(s) are over the required file size limit.                             |
+|                         |     Normal flow returns to Step 2.                                                   | |                         | NF6. The photo(s) are over the required file size limit.                             |
 |                         |     6.1 The application shows a message describing the error and prompts the owner   |
 |                         |     to choose another photo. Normal flow goes back to Step 2.                        |
 +-------------------------+--------------------------------------------------------------------------------------+
@@ -55,6 +54,11 @@
 |                         | As an owner, I want to optionally attach photographs of items to the item.           |
 |                         | Photos are optional for items.                                                       |
 +-------------------------+--------------------------------------------------------------------------------------+
+
+
+
+
+
 
 +-------------------------+--------------------------------------------------------------------------------------+
 | Title                   | UC06.02.01 ViewItemPhotograph                                                        |
@@ -83,41 +87,42 @@
 +-------------------------+--------------------------------------------------------------------------------------+
 | Tested By               |                                                                                      |
 +-------------------------+--------------------------------------------------------------------------------------+
-| Related User Story      | US06.01.01                                                                           |
+| Related User Story      | US06.02.01                                                                           |
 |                         | As an owner, I want to view any attached photograph for an item.                     |
 +-------------------------+--------------------------------------------------------------------------------------+
 
-
-| Title                 | UC06.02.01 ViewItemPhotograph |
-|:----------------------|:---|
-| Primary Actor         |Owner|
-| Goal                  |View any attached photograph for an item.|
-| Trigger               |Owner clicks an item from their own inventory or a friend's inventory view.|
-| Precondition          |Item exists and the photograph is attached to the item.|
-| Postcondition         |Owner has the photograph of the item in view.|
-| Normal Flow           |<ol><li> Owner clicks on item's thumbnail photograph.</li><li>Image is displayed on the full screen.</li></ol>|
-| Alternative Flow      |N/A|
-| Exceptions            |<ol><li>Application cannot retrieve image file from the database. The image is not displayed.</li></ol>|
-| Includes              |N/A|
-| Extends               |N/A|
-| Tested By             |TEXT|
-| Related User Story    |US06.02.01 - As an owner, I want to view any attached photograph for an item.|
-
-
-| Title                 | UC06.03.01 DeleteAttachedPhotograph |
-|:----------------------|:---|
-| Primary Actor         |Owner|
-| Goal                  |Delete attached photograph on an item.|
-| Trigger               |Owner wants to delete an attached photograph on an item.|
-| Precondition          |Photograph exists and is attached to the item|
-| Postcondition         |Photograph is no longer attached to the item and is deleted.|
-| Normal Flow           |<ol><li>Owner is viewing the item and its details.</li> <li>Owner attempts to delete an attached photograph.</li> <li>System prompts the owner to confirm the deletion of the photograph.</li> <li>The owner confirms yes on the dialog and the item is deleted.</li></ol>|
-| Alternative Flow      |N/A|
-| Exceptions            |N/A|
-| Includes              |N/A|
-| Extends               |N/A|
-| Tested By             |TEXT|
-| Related User Story    |US06.03.01 - As an owner, I want to delete any attached photograph receipt on an item, so that unclear images can be re-taken.|
++-------------------------+--------------------------------------------------------------------------------------+
+| Title                   | UC06.03.01 DeleteAttachedPhotograph                                                  |
++=========================+======================================================================================+
+| Actors                  | Owner                                                                                |
++-------------------------+--------------------------------------------------------------------------------------+
+| Goal                    | Delete attached photograph on an item.                                               |
++-------------------------+--------------------------------------------------------------------------------------+
+| Trigger                 | Owner wants to delete an attached photograph on an item.                             |
++-------------------------+--------------------------------------------------------------------------------------+
+| Precondition            | Photograph exists and is attached to the item                                        |
++-------------------------+--------------------------------------------------------------------------------------+
+| Postcondition           | Photograph is no longer attached to the item and is deleted.                         |
++-------------------------+--------------------------------------------------------------------------------------+
+| Normal Flow (NF)        | 1. Owner is viewing the item and its details.                                        |
+|                         | 2. Owner attempts to delete an attached photograph.                                  |
+|                         | 3. System prompts the owner to confirm the deletion of the photograph.               |
+|                         | 4. The owner confirms yes on the dialog and the item is deleted.                     |
++-------------------------+--------------------------------------------------------------------------------------+
+| Alternate Flow (AF)     | N/A                                                                                  |
++-------------------------+--------------------------------------------------------------------------------------+
+| Exceptions              | N/A                                                                                  |
++-------------------------+--------------------------------------------------------------------------------------+
+| Includes                | N/A                                                                                  |
++-------------------------+--------------------------------------------------------------------------------------+
+| Extends                 | N/A                                                                                  |
++-------------------------+--------------------------------------------------------------------------------------+
+| Tested By               |                                                                                      |
++-------------------------+--------------------------------------------------------------------------------------+
+| Related User Story      | US06.03.01                                                                           |
+|                         | As an owner, I want to delete any attached photograph receipt on an item, so that    |
+|                         |  unclear images can be re-taken.                                                     |
++-------------------------+--------------------------------------------------------------------------------------+
 
 
 +-------------------------+-------------------------------------------------------------------------------------+
