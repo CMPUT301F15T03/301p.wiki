@@ -56,8 +56,8 @@
 +-------------------------+-------------------------------------------------------------------------------------+
 | Alternate Flow          |                                                                                     |
 +-------------------------+-------------------------------------------------------------------------------------+
-| Exceptions              | :5.1 Other User Declines the Friend Request                                         |
-|                         | :5.2 User is not Friends with Other User                                            |
+| Exceptions              | :5.1: Other User Declines the Friend Request                                        |
+|                         | :5.2: User is not Friends with Other User                                           |
 +-------------------------+-------------------------------------------------------------------------------------+
 | Includes                |                                                                                     |
 +-------------------------+-------------------------------------------------------------------------------------+
@@ -124,17 +124,17 @@
 |                         | 6. User presses the confirm button                                                   |
 |                         | 7. User's Profile is created.                                                        |
 +-------------------------+--------------------------------------------------------------------------------------+
-| Alternate Flow          | :5.1.1 User enters their email                                                       |
-|                         | :5.2.1 User enters their phone number                                                |
+| Alternate Flow          | :5.1.1: User enters their email                                                      |
+|                         | :5.2.1: User enters their phone number                                               |
 +-------------------------+--------------------------------------------------------------------------------------+
-| Exceptions              | :3.1.1 User enters a username that already exists                                    |
-|                         | :3.1.2 User is propmted to enter a unique username                                   |
-|                         | :3.2.1 User does not enter a username                                                |
-|                         | :3.2.2 User is prompted to enter a unique username                                   |
-|                         | :4.1 User does not enter their city                                                  |
-|                         | :4.2 User is prompted to enter a city                                                |
-|                         | :5.1 User enters neither a email nor a phone number                                  |
-|                         | :5.2 User is prompted to enter an email or phone number                              |
+| Exceptions              | :3.1.1: User enters a username that already exists                                   |
+|                         | :3.1.2: User is propmted to enter a unique username                                  |
+|                         | :3.2.1: User does not enter a username                                               |
+|                         | :3.2.2: User is prompted to enter a unique username                                  |
+|                         | :4.1: User does not enter their city                                                 |
+|                         | :4.2: User is prompted to enter a city                                               |
+|                         | :5.1: User enters neither a email nor a phone number                                 |
+|                         | :5.2: User is prompted to enter an email or phone number                             |
 +-------------------------+--------------------------------------------------------------------------------------+
 | Includes                |                                                                                      |
 +-------------------------+--------------------------------------------------------------------------------------+
@@ -168,8 +168,8 @@
 +-------------------------+--------------------------------------------------------------------------------------+
 | Alternate Flow          |                                                                                      |
 +-------------------------+--------------------------------------------------------------------------------------+
-| Exceptions              | :4.1 Not all required fields are filled                                              |
-|                         | :4.2 User is prompted to enter the missing information                               |
+| Exceptions              | :4.1: Not all required fields are filled                                             |
+|                         | :4.2: User is prompted to enter the missing information                              |
 +-------------------------+--------------------------------------------------------------------------------------+
 | Includes                |                                                                                      |
 +-------------------------+--------------------------------------------------------------------------------------+
