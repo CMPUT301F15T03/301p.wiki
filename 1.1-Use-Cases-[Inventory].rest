@@ -246,3 +246,72 @@
 |                     | As an owner, I want the category for an item to be one of 10 relevant categories        |
 |                     | of books.                                                                               |
 +---------------------+-----------------------------------------------------------------------------------------+
+
++---------------------+-----------------------------------------------------------------------------------------+
+| Title               | UC1.07.01 - Navigate to Entry Item                                                      |
++=====================+=========================================================================================+
+| Actors              | Owner                                                                                   |
++---------------------+-----------------------------------------------------------------------------------------+
+| Goal                | Owner navigates to entry of item wiht minimal navigation                                |
++---------------------+-----------------------------------------------------------------------------------------+
+| Trigger             | User wants to navigate to an item's entry in their inventory                            |
++---------------------+-----------------------------------------------------------------------------------------+
+| Precondition        | The item in question exists in the users inventory                                      |
++---------------------+-----------------------------------------------------------------------------------------+
+| Postcondition       | Owner now sees item information in a view                                               |
++---------------------+-----------------------------------------------------------------------------------------+
+| Normal Flow         | - User selects hamburger menu (top left of screen)                                      |
+|                     | - Application presents drawer view with an option for inventory                         |
+|                     | - User selects inventory                                                                |
+|                     | - Application presents a view of the users inveroty with clickable items                |
+|                     | - User taps on an item                                                                  |
+|                     | - Application presents a view of the items information                                  |
++---------------------+-----------------------------------------------------------------------------------------+
+| Alternate Flow      |                                                                                         |
++---------------------+-----------------------------------------------------------------------------------------+
+| Exceptions          |                                                                                         |
++---------------------+-----------------------------------------------------------------------------------------+
+| Includes            |                                                                                         |
++---------------------+-----------------------------------------------------------------------------------------+
+| Extends             |                                                                                         |
++---------------------+-----------------------------------------------------------------------------------------+
+| Tested By           | MockInventoryTest.testNavigateToEntryItem() [NEEDS TO BE IMPLENTED STILL]               |
++---------------------+-----------------------------------------------------------------------------------------+
+| Related User Story  | US01.07.01                                                                              |
+|                     | As an owner, I want the entry of an item to have minimal required navigation in the     |
+|                     | user interface. It must be easy to describe an item.                                    |
++---------------------+-----------------------------------------------------------------------------------------+
+
++---------------------+-----------------------------------------------------------------------------------------+
+| Title               | UC1.08.01 - Change Public Status                                                        |
++=====================+=========================================================================================+
+| Goal                | Owner's item has been assigned either public or private status                          |
++---------------------+-----------------------------------------------------------------------------------------+
+| Trigger             | Owner wants to assign a public or private status to their item                          |
++---------------------+-----------------------------------------------------------------------------------------+
+| Precondition        | The item in question exists in the users inventory                                      |
++---------------------+-----------------------------------------------------------------------------------------+
+| Postcondition       | - Owner now sees appropriate public status assigned to the item                         |
+|                     | - Friends of owner can no longer see item if the item is set private                    |
++---------------------+-----------------------------------------------------------------------------------------+
+| Normal Flow         | - User selects an item to edit OR they are in the process of editing a new item to be   |
+|                     |   added                                                                                 |
+|                     | - Application presents an edit item view to the user                                    |
+|                     | - User selects either the private or public radio button under the privacy section      |
+|                     | - Application pushes changes of the item to the ElasticSearch server                    |
++---------------------+-----------------------------------------------------------------------------------------+
+| Alternate Flow      |                                                                                         |
++---------------------+-----------------------------------------------------------------------------------------+
+| Exceptions          | There is a problem pushing info to the ElasticSearch server when offline mode is        |
+|                     | disabled                                                                                |
++---------------------+-----------------------------------------------------------------------------------------+
+| Includes            |                                                                                         |
++---------------------+-----------------------------------------------------------------------------------------+
+| Extends             |                                                                                         |
++---------------------+-----------------------------------------------------------------------------------------+
+| Tested By           | MockInventoryTest.testChangePublicStatus() [NEEDS TO BE IMPLENTED STILL]                |
++---------------------+-----------------------------------------------------------------------------------------+
+| Related User Story  | US01.04.01                                                                              |
+|                     | As an owner, not every item in my inventory will be shared or listed. Items that are    |
+|                     | not to publicly shared will not be. As an owner, I might use them for trades.           |
++---------------------+-----------------------------------------------------------------------------------------+
