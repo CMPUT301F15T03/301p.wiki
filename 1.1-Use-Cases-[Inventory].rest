@@ -240,7 +240,7 @@
 +---------------------+-----------------------------------------------------------------------------------------+
 | Extends             |                                                                                         |
 +---------------------+-----------------------------------------------------------------------------------------+
-| Tested By           | MockInventoryTest.testChooseCategory() [NEEDS TO BE IMPLENTED STILL]                    |
+| Tested By           | MockInventoryTest.testChooseCategory()                                                  |
 +---------------------+-----------------------------------------------------------------------------------------+
 | Related User Story  | US01.07.01                                                                              |
 |                     | As an owner, I want the category for an item to be one of 10 relevant categories        |
@@ -309,7 +309,7 @@
 +---------------------+-----------------------------------------------------------------------------------------+
 | Extends             |                                                                                         |
 +---------------------+-----------------------------------------------------------------------------------------+
-| Tested By           | MockInventoryTest.testChangePublicStatus() [NEEDS TO BE IMPLENTED STILL]                |
+| Tested By           | MockInventoryTest.testChangePublicStatus()                                              |
 +---------------------+-----------------------------------------------------------------------------------------+
 | Related User Story  | US01.04.01                                                                              |
 |                     | As an owner, not every item in my inventory will be shared or listed. Items that are    |
