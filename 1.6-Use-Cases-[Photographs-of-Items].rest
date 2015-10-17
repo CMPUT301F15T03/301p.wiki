@@ -7,7 +7,7 @@
 +-------------------------+--------------------------------------------------------------------------------------+
 | Trigger                 | Owner wants to attach photographs of items to an item.                               |
 +-------------------------+--------------------------------------------------------------------------------------+
-| Precondition            | * Item exists in inventory.                                                          |
+| Precondition            | * Owner is creating or editing the item.                                             |
 |                         | * Application has access to owner's camera.                                          |
 |                         | * Application has access to owner's photo(s).                                        |
 |                         | * Photograph(s) to be attached already exist in Photos or will be taken on owner's   |
@@ -20,7 +20,7 @@
 |                         | 2. Application prompts the owner to choose between "Camera" or "Photos".             |
 |                         | 3. Owner chooses "Photos".                                                           |
 |                         | 4. Application displays the photos that the user has on their phone.                 |
-|                         | 5. Owner selects at up to five photos.                                               |
+|                         | 5. Owner selects up to five photos.                                                  |
 |                         | 6. Application successfully attaches the selected photos to the item.                |
 +-------------------------+--------------------------------------------------------------------------------------+
 | Alternate Flow (AF)     | 3. Owner chooses "Camera".                                                           |
