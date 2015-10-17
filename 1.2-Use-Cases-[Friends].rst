@@ -47,10 +47,7 @@
 +-------------------------+-------------------------------------------------------------------------------------+
 | Normal Flow             | 1. User navigates to a the profile of Other User                                    |
 |                         | 2. User selects "Add Friend"                                                        |
-|                         | 3. A Friend Request is sent to Other User                                           |
-|                         | 4. Other User opens his/her Friend Requests                                         |
-|                         | 5. Other User accepts the Friend Request                                            |
-|                         | 6. User and Other User are now Friends                                              |
+|                         | 3. Other User is added to User's Friends List.                                      |
 +-------------------------+-------------------------------------------------------------------------------------+
 | Alternate Flow          |                                                                                     |
 +-------------------------+-------------------------------------------------------------------------------------+
@@ -63,7 +60,10 @@
 +-------------------------+-------------------------------------------------------------------------------------+
 | Tested By               | ``MockFriendsTest.testAddFriend``                                                   |
 +-------------------------+-------------------------------------------------------------------------------------+
-| Related User Story      | US02.02.01                                                                          |
+| Related User Story      | US02.01.01                                                                          |
+|                         | As an owner, I want to track people I know. Adding a textual username should be     |
+|                         | enough                                                                              |
+|                         | US02.02.01                                                                          |
 |                         | As an User, I want to add friends                                                   |
 +-------------------------+-------------------------------------------------------------------------------------+
 
