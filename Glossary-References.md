@@ -7,7 +7,7 @@ Define any special terminology in the application domain (i.e., not programming 
 |:-----------------------------|:-----------|:---------:|
 | System                       |The software system, including the client and server|<a href= >Ref</a>|
 | User                         |Someone who uses the app|<a href=https://en.wikipedia.org/wiki/User_(computing)>Ref</a>|
-| Profile                      |Every User has a Profile, which is a browseable representation of that User. the Profile contains certain information about the User. Profiles can be viewed by other users.|<a href= >Ref</a>|
+| Profile                      |Every User has a Profile, which is a browseable representation of that User. the Profile contains certain information about the User. Profiles can be viewed by other users.|<a href=http://searchsecurity.techtarget.com/definition/user-profile >Ref</a>|
 | Friend                       |Another User, that has a mutual relationship with the current User|<a href= >Ref</a>|
 | Friends list                 |A list which contains any given User's Friends|<a href= >Ref</a>|
 | Borrower                     |A User that has borrowed an item from another User|<a href= >Ref</a>|
