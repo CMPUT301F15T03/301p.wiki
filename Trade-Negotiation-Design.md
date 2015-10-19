@@ -19,4 +19,4 @@ Design choices made:
 * Trade:
     * A Trade is the wrapper linked-list that contains the Negotiation objects. It observes the tail negotiation, and exposes out the entire chain of negotiations on demand (using Negotiation constructor)
     * It keeps a reference to the tail of a negotiation chain. On demand, it traverses the entire chain and provides the entire negotiation history by creating Negotiation objects using their GUIDs.
-    * When the tail notifies the Trade of its acceptance (see Negotiation (ix)), it will use a NotificationManager for sending the notifications.
+    * When the tail notifies the Trade of its acceptance (see Negotiation above), it will use a NotificationManager for sending the notifications.
