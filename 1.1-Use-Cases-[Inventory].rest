@@ -275,7 +275,7 @@
 +---------------------+-----------------------------------------------------------------------------------------+
 | Extends             |                                                                                         |
 +---------------------+-----------------------------------------------------------------------------------------+
-| Tested By           | MockInventoryTest.testNavigateToEntryItem() [NEEDS TO BE IMPLENTED STILL]               |
+| Tested By           | MockInventoryTest.testNavigateToEntryItem()                                             |
 +---------------------+-----------------------------------------------------------------------------------------+
 | Related User Story  | US01.07.01                                                                              |
 |                     | As an owner, I want the entry of an item to have minimal required navigation in the     |
