@@ -1,3 +1,5 @@
+DEPRECATED: Please see the updated [UML](https://github.com/CMPUT301F15T03/301p/blob/master/docs/uml/trading.pdf).
+
 Agenda: Review the UML/trading.pdf (as on Oct 19) to discuss possible improvements and additions
 
 Design choices made:
