@@ -62,7 +62,7 @@
 +---------------------+-----------------------------------------------------------------------------------------+
 | Trigger             | Owner wants to change one of the attributes associated with their item                  |
 +---------------------+-----------------------------------------------------------------------------------------+
-| Precondition        | - Owner has been created and does not have the particular item                          |
+| Precondition        | - Owner has been created and has the particular item                                    |
 |                     | - ElasticSearch server has a record of the item                                         |
 +---------------------+-----------------------------------------------------------------------------------------+
 | Postcondition       | - ElasticSearch server has a record of the updated item in inventory                    |
