@@ -112,7 +112,7 @@
 +---------------------+-----------------------------------------------------------------------------------------+
 | Trigger             | Owner wants to remove an item from their inventory                                      |
 +---------------------+-----------------------------------------------------------------------------------------+
-| Precondition        | - Owner has been created and does not have the particular item                          |
+| Precondition        | - Owner has been created and does have the particular item                              |
 |                     | - ElasticSearch server has a record of the item                                         |
 +---------------------+-----------------------------------------------------------------------------------------+
 | Postcondition       | - User no longer has item in their inventory                                            |
