@@ -15,4 +15,3 @@ The external reference sources used in this project are as follows. Copies of th
 * http://stackoverflow.com/questions/10751094/how-to-create-a-neat-two-columns-input-form-in-android ( 31 Oct, 2015)
 * http://developer.android.com/guide/topics/ui/controls/spinner.html#Populate (3 Nov, 2015)
 * http://stackoverflow.com/questions/22965839/espresso-click-by-text-in-list-view (5 Nov, 2015)
-* http://stackoverflow.com/questions/22965839/espresso-click-by-text-in-list-view (5 Nov, 2015)
