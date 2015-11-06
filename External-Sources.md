@@ -2,6 +2,7 @@ The project uses certain open source libraries either in the app, or in the test
 
 * This Android app is built using the Android Open Source Project, which is available under the [Apache License 2.0](http://www.apache.org/licenses/LICENSE-2.0). All Android modules used in this project, including the support libraries and the support test libraries, use the same license. See [details](https://source.android.com/source/licenses.html). The Linux kernel is available under the [GNU GPL 2 License](https://www.kernel.org/pub/linux/kernel/COPYING).
 * JUnit, used in the testing module "ca.ualberta.cmput301.t03(androidTest)", is available under the [Eclipse Public License 1.0](http://junit.org/license.html)
+* Hamcrest, used for test assertions, is available under the [BSD 3-Clause License](http://opensource.org/licenses/BSD-3-Clause).
 * The Gson package, used for serializing and deserializing in the "datamanager" module, is available under the [Apache License 2.0](https://github.com/google/gson/blob/master/LICENSE).
 * The Apache Commons IO package, used in the "datamanager" module, is available under the [Apache License 2.0](https://docs.oracle.com/cd/E17952_01/mysql-monitor-2.3-en/license-apache-commons-io.html).
 * The Parceler package, used for inter context object transfer, is available under the [Apache License 2.0](http://mvnrepository.com/artifact/org.parceler/parceler-project/0.1.0).
