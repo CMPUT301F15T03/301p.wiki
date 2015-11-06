@@ -1,4 +1,12 @@
-The external sources used in this project are as follows. Copies of these references are also present as inline comments at the actual place of use as well:
+The project uses certain open source libraries either in the app, or in the test modules. Here are the licenses:
+
+* This Android app is built using the Android Open Source Project, which is available under the [Apache License 2.0](http://www.apache.org/licenses/LICENSE-2.0). All Android modules, including the support libraries used in this project, use the same license. See [details](https://source.android.com/source/licenses.html). The Linux kernel is available under the [GNU GPL 2 License](https://www.kernel.org/pub/linux/kernel/COPYING).
+* JUnit, used in the testing module "ca.ualberta.cmput301.t03(androidTest)", is available under the [Eclipse Public License 1.0](http://junit.org/license.html)
+* The Gson package, used for serializing and deserializing in the "datamanager" module, is available under the [Apache License 2.0](https://github.com/google/gson/blob/master/LICENSE).
+* The Apache Commons IO package, used in the "datamanager" module, is available under the [Apache License 2.0](https://docs.oracle.com/cd/E17952_01/mysql-monitor-2.3-en/license-apache-commons-io.html).
+* The Parceler package, used for inter context object transfer, is available under the [Apache License 2.0](http://mvnrepository.com/artifact/org.parceler/parceler-project/0.1.0).
+
+The external reference sources used in this project are as follows. Copies of these references are also present as inline comments at the actual place of use as well:
 
 * http://stackoverflow.com/questions/1149703/how-can-i-convert-a-stack-trace-to-a-string (Date of access: 30 Oct, 2015)
 * http://developer.android.com/reference/android/test/AndroidTestCase.html (30 Oct, 2015)
