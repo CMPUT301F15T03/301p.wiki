@@ -6,6 +6,8 @@ The project uses certain open source libraries either in the app, or in the test
 * The Gson package, used for serializing and deserializing in the "datamanager" module, is available under the [Apache License 2.0](https://github.com/google/gson/blob/master/LICENSE).
 * The Apache Commons IO package, used in the "datamanager" module, is available under the [Apache License 2.0](https://docs.oracle.com/cd/E17952_01/mysql-monitor-2.3-en/license-apache-commons-io.html).
 * The Parceler package, used for inter context object transfer, is available under the [Apache License 2.0](http://mvnrepository.com/artifact/org.parceler/parceler-project/0.1.0).
+* The android-priority-job-queue package, used for queuing up requests in the QueuedDataManager, is available under the [MIT License](https://github.com/yigit/android-priority-jobqueue#license).
+
 
 The external reference sources used in this project are as follows. Copies of these references are also present as inline comments at the actual place of use as well:
 
@@ -16,3 +18,4 @@ The external reference sources used in this project are as follows. Copies of th
 * http://stackoverflow.com/questions/10751094/how-to-create-a-neat-two-columns-input-form-in-android ( 31 Oct, 2015)
 * http://developer.android.com/guide/topics/ui/controls/spinner.html#Populate (3 Nov, 2015)
 * http://stackoverflow.com/questions/22965839/espresso-click-by-text-in-list-view (5 Nov, 2015)
+* https://github.com/yigit/android-priority-jobqueue/blob/master/examples/twitter/TwitterClient/src/com/path/android/jobqueue/examples/twitter/TwitterApplication.java (15 Nov, 2015)
