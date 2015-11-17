@@ -3,34 +3,34 @@
 
 ###Updates
 - Kyle
-Worked on: Models, initialize user, Observer pattern between everything, UML, tests, everything!!!
-Going to work on: use cases for option we're NOT doing, use cases for new user stories
-Blockers:
+- Worked on: Models, initialize user, Observer pattern between everything, UML, tests, everything!!!
+- Going to work on: use cases for option we're NOT doing, use cases for new user stories
+- Blockers: none
 
 - Udey
-Worked on: Finished cache data manager for offline access updated uml, javadocs, test cases, QDM implemented and ready to use. 
-This week: talk to team because back end is done. work on queries for second option (statistically getting top traders, etc)
-Blockers: nothing.
+- Worked on: Finished cache data manager for offline access updated uml, javadocs, test cases, QDM implemented and ready to use. 
+- This week: talk to team because back end is done. work on queries for second option (statistically getting top traders, etc)
+- Blockers: nothing.
 
 - Quentin
-Worked on: Inventory and Browsables, tests, javadocs.
-This week: Filters on browsables and inventory (public/private items, etc). Photos on items, serializing and auto-resizing.
-Blockers: nothing
+- Worked on: Inventory and Browsables, tests, javadocs.
+- This week: Filters on browsables and inventory (public/private items, etc). Photos on items, serializing and auto-resizing.
+- Blockers: nothing
 
 - John
-Worked on: Everything for Friends, FriendsList, User, UserProfile, tests for all their associated use cases. Wrote use cases for Option 1. UML multiplicities and fixed PDF and PNG. Consistent way of setup/teardown test cases for all.
-This week: Working on whichever option (2?), implementing data manager functionality for this option. Teamwork!
-Blockers: nothing, out of time two days this week
+- Worked on: Everything for Friends, FriendsList, User, UserProfile, tests for all their associated use cases. Wrote use cases for Option 1. UML multiplicities and fixed PDF and PNG. Consistent way of setup/teardown test cases for all.
+- This week: Working on whichever option (2?), implementing data manager functionality for this option. Teamwork!
+- Blockers: nothing, out of time two days this week
 
 - Ross
-Worked on: Implementation and uml and javadocs for Trading. Offering trades, no editing trades, trade history shows up. Unit and UI tests for trading
-This week: Implementing rest of trading stuff, with Top Traders. Trade tile view. Editing trade while proposing it. Counter trades.
-Blockers: none.
+- Worked on: Implementation and uml and javadocs for Trading. Offering trades, no editing trades, trade history shows up. Unit and UI tests for trading
+- This week: Implementing rest of trading stuff, with Top Traders. Trade tile view. Editing trade while proposing it. Counter trades.
+- Blockers: none.
 
 - Michelle
-Worked on: Items, editing and adding items: javadocs, uml, etc.
-This week: Photos and cloning items.
-Blockers: none
+- Worked on: Items, editing and adding items: javadocs, uml, etc.
+- This week: Photos and cloning items.
+- Blockers: none
 
 ### Notes
 - Advice from Josh: Don't do GPS. Why? Finding distance between things.
