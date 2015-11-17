@@ -41,5 +41,13 @@ Blockers: none
 #### Photos
 - Android can give you JPEG files base 64 encode them and GSON will do the rest.
 - Enforcing sizes? Decrease to half resolution until it's below file size requirement. Might look like crap? Maybe not. 
+- Photo will store a base64. Getters and setters will do the "magic". Getter -> Gets base 64 and converts to jpeg / Android photo. Setter takes a path and encodes to base 64.
 
-####
+#### Feedback
+- JAVADOCS: Provide examples for setters and getters. EX. setName - what kind of name? first, last, etc. So list examples for Javadocs. 
+- P5 is worth a lot! 
+- Anything easily extracted from Java code should not be in Javadoc.
+
+- Threading Issues: Sorted out for write and delete operations for QDM (can run it directly in UI Thread)
+
+- ONE Easy point: YouTube video. Make it fun, not difficult.
