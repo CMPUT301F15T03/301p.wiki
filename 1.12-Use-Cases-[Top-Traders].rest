@@ -2,15 +2,16 @@
 +-------------------------+-------------------------------------------------------------------------------------+
 | Title                   | UC12.01.01 See top traders                                                          |
 +=========================+=====================================================================================+
-| Actors                  |                                                                                     |
+| Actors                  | Primary Application User                                                            |
 +-------------------------+-------------------------------------------------------------------------------------+
-| Goal                    |                                                                                     |
+| Goal                    | View The list of top traders in order of how many trades they have successfully     |
+|                         | completed                                                                           |
 +-------------------------+-------------------------------------------------------------------------------------+
-| Trigger                 |                                                                                     |
+| Trigger                 | User navigates to the top traders view from the navigation slide out bar            |
 +-------------------------+-------------------------------------------------------------------------------------+
-| Precondition            |                                                                                     |
+| Precondition            | At least one user exists with a completed trade                                     |
 +-------------------------+-------------------------------------------------------------------------------------+
-| Postcondition           |                                                                                     |
+| Postcondition           | Primary application user is presented with a list of top traders                    |
 +-------------------------+-------------------------------------------------------------------------------------+
 | Normal Flow             |                                                                                     |
 +-------------------------+-------------------------------------------------------------------------------------+
@@ -26,5 +27,5 @@
 +-------------------------+-------------------------------------------------------------------------------------+
 | Related User Story      | US12.01.01 - As a user, I should be able to see friends and users who are           |
 |                         | top-traders. Top traders are users with successful (current, in-progress, and       |
-|                         | complete) trades. The more successful traders, the more top the trader.             |
+|                         | complete) trades. The more successful trades, the more top the trader.              |
 +-------------------------+-------------------------------------------------------------------------------------+
