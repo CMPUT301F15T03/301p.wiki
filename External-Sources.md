@@ -19,3 +19,4 @@ The external reference sources used in this project are as follows. Copies of th
 * http://developer.android.com/guide/topics/ui/controls/spinner.html#Populate (3 Nov, 2015)
 * http://stackoverflow.com/questions/22965839/espresso-click-by-text-in-list-view (5 Nov, 2015)
 * https://github.com/yigit/android-priority-jobqueue/blob/master/examples/twitter/TwitterClient/src/com/path/android/jobqueue/examples/twitter/TwitterApplication.java (15 Nov, 2015)
+* http://developer.android.com/guide/topics/ui/notifiers/notifications.html (29 Nov, 2015)
