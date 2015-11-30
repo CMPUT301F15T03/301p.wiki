@@ -24,3 +24,4 @@ The external reference sources used in this project are as follows. Copies of th
 * http://stackoverflow.com/questions/6513718/how-to-make-a-scrollable-tablelayout (28 Nov, 2015)
 * https://developers.google.com/games/services/images/branding/ic_play_games_badge_leaderboards_gray.png (28 Nov, 2015)
 * http://xeogame.com/sites/xeogame.com/files/add_friends_icon.jpg (29 Nov, 2015)
+* https://github.com/codepath/android_guides/wiki/Using-an-ArrayAdapter-with-ListView (28 Nov 2015)
