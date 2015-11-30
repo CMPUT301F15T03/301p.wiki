@@ -22,5 +22,5 @@ The external reference sources used in this project are as follows. Copies of th
 * http://developer.android.com/guide/topics/ui/notifiers/notifications.html (29 Nov, 2015)
 * http://stackoverflow.com/questions/27874038/how-to-make-intent-chooser-for-camera-or-gallery-application-in-android-like-wha (29 Nov, 2015)
 * http://stackoverflow.com/questions/6513718/how-to-make-a-scrollable-tablelayout (28 Nov, 2015)
-* https://developers.google.com/games/services/images/branding/ic_play_games_badge_leaderboards_gray.png (28 Nove, 2015)
+* https://developers.google.com/games/services/images/branding/ic_play_games_badge_leaderboards_gray.png (28 Nov, 2015)
 * http://xeogame.com/sites/xeogame.com/files/add_friends_icon.jpg (29 Nov, 2015)
