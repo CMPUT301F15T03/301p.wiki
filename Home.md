@@ -1,5 +1,8 @@
 #Photography Trading Post Wiki: Project Part 2
 
+## Video
+[Check out a video demo of Trading Post here](https://youtu.be/MbHIZUPE8Ck)
+
 ##Use cases
 * [Inventory](https://github.com/CMPUT301F15T03/301p/wiki/1.01-Use-Cases-%5BInventory%5D)
 * [User](https://github.com/CMPUT301F15T03/301p/wiki/1.10-Use-Cases-%5BUser%5D)
